@@ -5985,3 +5985,4 @@
 {"waktu": "2026-11-29T12:22:03.290790+00:00", "simbol": "ERA", "arah": "SELL", "level": "TP", "level_harga": 0.05755236, "harga_kini": 0.0638, "entry": 0.0633, "pelajaran": "ERA SELL menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-11-29T12:22:03.290833+00:00", "simbol": "ERA", "arah": "SELL", "level": "STOP", "level_harga": 0.07182651, "harga_kini": 0.0638, "entry": 0.0633, "pelajaran": "ERA SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-11-29T12:22:03.290850+00:00", "simbol": "ERA", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.05493948, "harga_kini": 0.0638, "entry": 0.0633, "pelajaran": "ERA SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
+{"waktu": "2026-11-29T12:31:51.635635+00:00", "simbol": "RLUSD", "arah": "BUY", "level": "STOP", "level_harga": 1.0008, "harga_kini": 1.0008, "entry": 1.0017, "pelajaran": "RLUSD BUY menyentuh STOP — vonis pasar datang, catat hasil"}
