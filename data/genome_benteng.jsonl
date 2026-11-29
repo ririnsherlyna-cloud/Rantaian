@@ -5931,3 +5931,4 @@
 {"waktu": "2026-11-29T03:52:06.316928+00:00", "simbol": "ROBO", "arah": "SELL", "level": "TP", "level_harga": 0.002518878, "harga_kini": 0.00319, "entry": 0.00318, "pelajaran": "ROBO SELL menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-11-29T03:52:06.316966+00:00", "simbol": "ROBO", "arah": "SELL", "level": "STOP", "level_harga": 0.003912354, "harga_kini": 0.00319, "entry": 0.00318, "pelajaran": "ROBO SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-11-29T03:52:06.316978+00:00", "simbol": "ROBO", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.002257041, "harga_kini": 0.00319, "entry": 0.00318, "pelajaran": "ROBO SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
+{"waktu": "2026-11-29T03:56:58.354487+00:00", "simbol": "RLUSD", "arah": "BUY", "level": "STOP", "level_harga": 1.0008, "harga_kini": 1.0008, "entry": 1.0017, "pelajaran": "RLUSD BUY menyentuh STOP — vonis pasar datang, catat hasil"}
