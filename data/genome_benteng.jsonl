@@ -5910,3 +5910,4 @@
 {"waktu": "2026-11-29T01:45:25.308708+00:00", "simbol": "MET", "arah": "SELL", "level": "TP", "level_harga": 0.1563946, "harga_kini": 0.1726, "entry": 0.1719, "pelajaran": "MET SELL menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-11-29T01:45:25.308746+00:00", "simbol": "MET", "arah": "SELL", "level": "STOP", "level_harga": 0.1946768, "harga_kini": 0.1726, "entry": 0.1719, "pelajaran": "MET SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-11-29T01:45:25.308758+00:00", "simbol": "MET", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.1493412, "harga_kini": 0.1726, "entry": 0.1719, "pelajaran": "MET SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
+{"waktu": "2026-11-29T01:55:12.042177+00:00", "simbol": "RLUSD", "arah": "BUY", "level": "STOP", "level_harga": 1.0008, "harga_kini": 1.0008, "entry": 1.0017, "pelajaran": "RLUSD BUY menyentuh STOP — vonis pasar datang, catat hasil"}
