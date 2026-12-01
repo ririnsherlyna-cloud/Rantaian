@@ -6284,3 +6284,4 @@
 {"waktu": "2026-12-01T08:28:21.597109+00:00", "simbol": "FF", "arah": "SELL", "level": "STOP", "level_harga": 0.09272105, "harga_kini": 0.08328, "entry": 0.08354, "pelajaran": "FF SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-01T08:28:21.597131+00:00", "simbol": "FF", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.07358098, "harga_kini": 0.08328, "entry": 0.08354, "pelajaran": "FF SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-01T08:28:21.597144+00:00", "simbol": "ASTER", "arah": "BUY", "level": "STOP", "level_harga": 0.665516, "harga_kini": 0.4804, "entry": 0.7131, "pelajaran": "ASTER BUY menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-01T08:57:46.096490+00:00", "simbol": "ETH", "arah": "SELL", "level": "STOP", "level_harga": 2499.21, "harga_kini": 1702.95, "entry": 2324.55, "pelajaran": "ETH SELL menyentuh STOP — vonis pasar datang, catat hasil"}
