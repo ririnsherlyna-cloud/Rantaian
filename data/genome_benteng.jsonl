@@ -6334,3 +6334,5 @@
 {"waktu": "2026-12-01T15:54:00.108378+00:00", "simbol": "XRP", "arah": "SELL", "level": "STOP", "level_harga": 1.40684, "harga_kini": 0.9564, "entry": 1.3092, "pelajaran": "XRP SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-01T15:54:00.108387+00:00", "simbol": "ADA", "arah": "SELL", "level": "STOP", "level_harga": 0.227953, "harga_kini": 0.1508, "entry": 0.2067, "pelajaran": "ADA SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-01T16:23:30.794760+00:00", "simbol": "NIL", "arah": "BUY", "level": "STOP", "level_harga": 0.0703149, "harga_kini": 0.0443, "entry": 0.09039, "pelajaran": "NIL BUY menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-01T16:48:07.920402+00:00", "simbol": "WLD", "arah": "SELL", "level": "STOP", "level_harga": 0.538153, "harga_kini": 0.2498, "entry": 0.4449, "pelajaran": "WLD SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-01T16:48:07.920450+00:00", "simbol": "BNB", "arah": "BUY", "level": "STOP", "level_harga": 709.419, "harga_kini": 562.73, "entry": 742.88, "pelajaran": "BNB BUY menyentuh STOP — vonis pasar datang, catat hasil"}
