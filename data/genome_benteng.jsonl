@@ -6375,3 +6375,4 @@
 {"waktu": "2026-12-01T21:12:42.114538+00:00", "simbol": "ADA", "arah": "SELL", "level": "STOP", "level_harga": 0.227953, "harga_kini": 0.1502, "entry": 0.2067, "pelajaran": "ADA SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-01T21:37:05.753968+00:00", "simbol": "ENA", "arah": "BUY", "level": "STOP", "level_harga": 0.171856, "harga_kini": 0.1072, "entry": 0.2072, "pelajaran": "ENA BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-01T21:56:37.871629+00:00", "simbol": "GTC", "arah": "BUY", "level": "STOP", "level_harga": 0.121474, "harga_kini": 0.12146, "entry": 0.23908, "pelajaran": "GTC BUY menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-01T22:01:30.553597+00:00", "simbol": "DOGE", "arah": "SELL", "level": "STOP", "level_harga": 0.0841651, "harga_kini": 0.05892, "entry": 0.07777, "pelajaran": "DOGE SELL menyentuh STOP — vonis pasar datang, catat hasil"}
