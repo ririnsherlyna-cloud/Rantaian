@@ -6310,3 +6310,4 @@
 {"waktu": "2026-12-01T13:16:27.396871+00:00", "simbol": "KITE", "arah": "SELL", "level": "TP", "level_harga": 0.1072759, "harga_kini": 0.1141, "entry": 0.1137, "pelajaran": "KITE SELL menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-01T13:16:27.396916+00:00", "simbol": "KITE", "arah": "SELL", "level": "STOP", "level_harga": 0.1234782, "harga_kini": 0.1141, "entry": 0.1137, "pelajaran": "KITE SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-01T13:16:27.396935+00:00", "simbol": "KITE", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.1042454, "harga_kini": 0.1141, "entry": 0.1137, "pelajaran": "KITE SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-01T13:45:44.369790+00:00", "simbol": "LINK", "arah": "SELL", "level": "STOP", "level_harga": 12.5581, "harga_kini": 9.19, "entry": 11.406, "pelajaran": "LINK SELL menyentuh STOP — vonis pasar datang, catat hasil"}
