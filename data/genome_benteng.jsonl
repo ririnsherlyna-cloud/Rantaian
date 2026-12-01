@@ -6305,3 +6305,4 @@
 {"waktu": "2026-12-01T11:34:02.593758+00:00", "simbol": "MEGA", "arah": "SELL", "level": "STOP", "level_harga": 0.03944966, "harga_kini": 0.03842, "entry": 0.03842, "pelajaran": "MEGA SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-01T11:34:02.593774+00:00", "simbol": "MEGA", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.03356788, "harga_kini": 0.03842, "entry": 0.03842, "pelajaran": "MEGA SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-01T11:58:27.446678+00:00", "simbol": "NIL", "arah": "BUY", "level": "STOP", "level_harga": 0.0703149, "harga_kini": 0.04561, "entry": 0.09039, "pelajaran": "NIL BUY menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-01T12:23:00.890328+00:00", "simbol": "BTC", "arah": "SELL", "level": "STOP", "level_harga": 83868.5, "harga_kini": 61258.02, "entry": 80150.56, "pelajaran": "BTC SELL menyentuh STOP — vonis pasar datang, catat hasil"}
