@@ -6463,3 +6463,4 @@
 {"waktu": "2026-12-02T08:06:39.807001+00:00", "simbol": "BCH", "arah": "BUY", "level": "STOP", "level_harga": 256.219, "harga_kini": 215.4, "entry": 281.2, "pelajaran": "BCH BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-02T08:06:39.807037+00:00", "simbol": "BNB", "arah": "BUY", "level": "STOP", "level_harga": 709.419, "harga_kini": 571.32, "entry": 742.88, "pelajaran": "BNB BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-02T08:06:39.807052+00:00", "simbol": "PUMP", "arah": "SELL", "level": "STOP", "level_harga": 0.00512079, "harga_kini": 0.002929, "entry": 0.004287, "pelajaran": "PUMP SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-02T08:35:49.188657+00:00", "simbol": "TRX", "arah": "SELL", "level": "STOP", "level_harga": 0.335414, "harga_kini": 0.2921, "entry": 0.3295, "pelajaran": "TRX SELL menyentuh STOP — vonis pasar datang, catat hasil"}
