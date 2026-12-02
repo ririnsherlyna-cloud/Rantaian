@@ -6519,3 +6519,5 @@
 {"waktu": "2026-12-02T14:27:44.555611+00:00", "simbol": "SPCXB", "arah": "SELL", "level": "STOP", "level_harga": 162.538, "harga_kini": 135.87, "entry": 148.25, "pelajaran": "SPCXB SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-02T14:27:44.555622+00:00", "simbol": "NVDAB", "arah": "SELL", "level": "STOP", "level_harga": 227.503, "harga_kini": 153.98, "entry": 216.91, "pelajaran": "NVDAB SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-02T14:27:44.555628+00:00", "simbol": "SOL", "arah": "SELL", "level": "STOP", "level_harga": 108.705, "harga_kini": 72.01, "entry": 100.95, "pelajaran": "SOL SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-02T17:05:21.033363+00:00", "simbol": "TRX", "arah": "SELL", "level": "STOP", "level_harga": 0.335414, "harga_kini": 0.2914, "entry": 0.3295, "pelajaran": "TRX SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-02T17:05:21.033394+00:00", "simbol": "TAO", "arah": "SELL", "level": "STOP", "level_harga": 280.946, "harga_kini": 183.1, "entry": 251.4, "pelajaran": "TAO SELL menyentuh STOP — vonis pasar datang, catat hasil"}
