@@ -6593,3 +6593,5 @@
 {"waktu": "2026-12-03T03:07:43.374464+00:00", "simbol": "TRX", "arah": "SELL", "level": "STOP", "level_harga": 0.335414, "harga_kini": 0.2907, "entry": 0.3295, "pelajaran": "TRX SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-03T03:07:43.374474+00:00", "simbol": "SOL", "arah": "SELL", "level": "STOP", "level_harga": 108.705, "harga_kini": 71.06, "entry": 100.95, "pelajaran": "SOL SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-03T03:07:43.374524+00:00", "simbol": "TAO", "arah": "SELL", "level": "STOP", "level_harga": 280.946, "harga_kini": 183.1, "entry": 251.4, "pelajaran": "TAO SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-03T03:31:58.093597+00:00", "simbol": "LINK", "arah": "SELL", "level": "STOP", "level_harga": 12.5581, "harga_kini": 8.873, "entry": 11.406, "pelajaran": "LINK SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-03T03:31:58.093640+00:00", "simbol": "ANIME", "arah": "SELL", "level": "STOP", "level_harga": 0.003553, "harga_kini": 0.002246, "entry": 0.00277, "pelajaran": "ANIME SELL menyentuh STOP — vonis pasar datang, catat hasil"}
