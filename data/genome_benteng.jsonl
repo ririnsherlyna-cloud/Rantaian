@@ -6619,3 +6619,4 @@
 {"waktu": "2026-12-03T06:42:28.781776+00:00", "simbol": "KITE", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.09524167, "harga_kini": 0.1021, "entry": 0.1037, "pelajaran": "KITE SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-03T07:02:20.177729+00:00", "simbol": "ZRO", "arah": "SELL", "level": "TP", "level_harga": 0.8676656, "harga_kini": 0.955, "entry": 0.956, "pelajaran": "ZRO SELL menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-03T07:02:20.177784+00:00", "simbol": "ZRO", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.8275794, "harga_kini": 0.955, "entry": 0.956, "pelajaran": "ZRO SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-03T07:12:13.002605+00:00", "simbol": "GTC", "arah": "BUY", "level": "STOP", "level_harga": 0.121474, "harga_kini": 0.12133, "entry": 0.23908, "pelajaran": "GTC BUY menyentuh STOP — vonis pasar datang, catat hasil"}
