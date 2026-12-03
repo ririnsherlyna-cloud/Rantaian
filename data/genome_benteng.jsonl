@@ -6653,3 +6653,4 @@
 {"waktu": "2026-12-03T13:15:00.459451+00:00", "simbol": "MEGA", "arah": "SELL", "level": "TP", "level_harga": 0.03387284, "harga_kini": 0.03718, "entry": 0.03656, "pelajaran": "MEGA SELL menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-03T13:15:00.459498+00:00", "simbol": "MEGA", "arah": "SELL", "level": "STOP", "level_harga": 0.04020869, "harga_kini": 0.03718, "entry": 0.03656, "pelajaran": "MEGA SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-03T13:15:00.459508+00:00", "simbol": "MEGA", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.03262801, "harga_kini": 0.03718, "entry": 0.03656, "pelajaran": "MEGA SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-03T17:01:56.732873+00:00", "simbol": "SNDKB", "arah": "SELL", "level": "STOP", "level_harga": 1439.89, "harga_kini": 100.61, "entry": 1270.66, "pelajaran": "SNDKB SELL menyentuh STOP — vonis pasar datang, catat hasil"}
