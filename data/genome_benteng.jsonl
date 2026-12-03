@@ -6649,3 +6649,4 @@
 {"waktu": "2026-12-03T12:40:50.716178+00:00", "simbol": "ZAMA", "arah": "SELL", "level": "TP", "level_harga": 0.04201163, "harga_kini": 0.04722, "entry": 0.04722, "pelajaran": "ZAMA SELL menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-03T12:40:50.716222+00:00", "simbol": "ZAMA", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.03969469, "harga_kini": 0.04722, "entry": 0.04722, "pelajaran": "ZAMA SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-03T12:55:25.549564+00:00", "simbol": "NIGHT", "arah": "SELL", "level": "STOP", "level_harga": 0.0456799, "harga_kini": 0.04564, "entry": 0.03979, "pelajaran": "NIGHT SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-03T13:10:07.301734+00:00", "simbol": "RLUSD", "arah": "BUY", "level": "TP", "level_harga": 1.00200051, "harga_kini": 1.0021, "entry": 1.0017, "pelajaran": "RLUSD BUY menyentuh TP — vonis pasar datang, catat hasil"}
