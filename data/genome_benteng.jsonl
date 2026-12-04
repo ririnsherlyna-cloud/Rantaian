@@ -6738,3 +6738,5 @@
 {"waktu": "2026-12-04T13:08:54.084067+00:00", "simbol": "ETH", "arah": "SELL", "level": "STOP", "level_harga": 2499.21, "harga_kini": 1577.94, "entry": 2324.55, "pelajaran": "ETH SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-04T13:08:54.084077+00:00", "simbol": "LINK", "arah": "SELL", "level": "STOP", "level_harga": 12.5581, "harga_kini": 8.519, "entry": 11.406, "pelajaran": "LINK SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-04T13:08:54.084087+00:00", "simbol": "ADA", "arah": "SELL", "level": "STOP", "level_harga": 0.227953, "harga_kini": 0.1396, "entry": 0.2067, "pelajaran": "ADA SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-04T13:37:58.959740+00:00", "simbol": "OP", "arah": "SELL", "level": "STOP", "level_harga": 0.134374, "harga_kini": 0.0728, "entry": 0.1119, "pelajaran": "OP SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-04T13:37:58.959776+00:00", "simbol": "NEAR", "arah": "SELL", "level": "STOP", "level_harga": 5.33607, "harga_kini": 3.334, "entry": 4.51, "pelajaran": "NEAR SELL menyentuh STOP — vonis pasar datang, catat hasil"}
