@@ -6810,3 +6810,4 @@
 {"waktu": "2026-12-04T23:33:54.397211+00:00", "simbol": "KAT", "arah": "SELL", "level": "TP", "level_harga": 0.001739273, "harga_kini": 0.00209, "entry": 0.00211, "pelajaran": "KAT SELL menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-04T23:33:54.397259+00:00", "simbol": "KAT", "arah": "SELL", "level": "STOP", "level_harga": 0.002725276, "harga_kini": 0.00209, "entry": 0.00211, "pelajaran": "KAT SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-04T23:33:54.397270+00:00", "simbol": "KAT", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.001586478, "harga_kini": 0.00209, "entry": 0.00211, "pelajaran": "KAT SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-04T23:38:43.768454+00:00", "simbol": "NIGHT", "arah": "SELL", "level": "STOP", "level_harga": 0.0456799, "harga_kini": 0.04524, "entry": 0.03979, "pelajaran": "NIGHT SELL menyentuh STOP — vonis pasar datang, catat hasil"}
