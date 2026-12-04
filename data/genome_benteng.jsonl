@@ -6803,3 +6803,4 @@
 {"waktu": "2026-12-04T22:59:43.044000+00:00", "simbol": "EDU", "arah": "SELL", "level": "TP", "level_harga": 0.0218312, "harga_kini": 0.0291, "entry": 0.029, "pelajaran": "EDU SELL menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-04T22:59:43.044043+00:00", "simbol": "EDU", "arah": "SELL", "level": "STOP", "level_harga": 0.0390485, "harga_kini": 0.0291, "entry": 0.029, "pelajaran": "EDU SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-04T22:59:43.044054+00:00", "simbol": "EDU", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.01913286, "harga_kini": 0.0291, "entry": 0.029, "pelajaran": "EDU SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-04T23:04:26.184752+00:00", "simbol": "NIGHT", "arah": "SELL", "level": "STOP", "level_harga": 0.0456799, "harga_kini": 0.04526, "entry": 0.03979, "pelajaran": "NIGHT SELL menyentuh STOP — vonis pasar datang, catat hasil"}
