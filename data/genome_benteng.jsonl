@@ -6746,3 +6746,5 @@
 {"waktu": "2026-12-04T14:02:22.579068+00:00", "simbol": "FIL", "arah": "SELL", "level": "STOP", "level_harga": 1.08525, "harga_kini": 0.4866, "entry": 0.9139, "pelajaran": "FIL SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-04T14:02:22.579078+00:00", "simbol": "BNB", "arah": "BUY", "level": "STOP", "level_harga": 709.419, "harga_kini": 506.9, "entry": 742.88, "pelajaran": "BNB BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-04T14:02:22.579087+00:00", "simbol": "SPCXB", "arah": "SELL", "level": "STOP", "level_harga": 162.538, "harga_kini": 135.27, "entry": 148.25, "pelajaran": "SPCXB SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-04T14:27:03.710669+00:00", "simbol": "ASTER", "arah": "BUY", "level": "STOP", "level_harga": 0.665516, "harga_kini": 0.404, "entry": 0.7131, "pelajaran": "ASTER BUY menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-04T14:27:03.710706+00:00", "simbol": "XAUT", "arah": "SELL", "level": "STOP", "level_harga": 4095.96, "harga_kini": 3703.23, "entry": 4007.41, "pelajaran": "XAUT SELL menyentuh STOP — vonis pasar datang, catat hasil"}
