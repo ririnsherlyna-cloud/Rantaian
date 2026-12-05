@@ -6902,3 +6902,4 @@
 {"waktu": "2026-12-05T13:26:53.755658+00:00", "simbol": "ETC", "arah": "SELL", "level": "TP", "level_harga": 3.29589, "harga_kini": 4.1, "entry": 4.05, "pelajaran": "ETC SELL menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-05T13:26:53.755697+00:00", "simbol": "ETC", "arah": "SELL", "level": "STOP", "level_harga": 5.29902, "harga_kini": 4.1, "entry": 4.05, "pelajaran": "ETC SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-05T13:26:53.755709+00:00", "simbol": "ETC", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 2.989043, "harga_kini": 4.1, "entry": 4.05, "pelajaran": "ETC SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-05T13:31:47.278210+00:00", "simbol": "RLUSD", "arah": "BUY", "level": "STOP", "level_harga": 1.0008, "harga_kini": 1.0008, "entry": 1.0017, "pelajaran": "RLUSD BUY menyentuh STOP — vonis pasar datang, catat hasil"}
