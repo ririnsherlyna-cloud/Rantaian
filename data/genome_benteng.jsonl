@@ -6973,3 +6973,4 @@
 {"waktu": "2026-12-05T21:57:45.553272+00:00", "simbol": "ARKM", "arah": "SELL", "level": "STOP", "level_harga": 0.06529479, "harga_kini": 0.056, "entry": 0.0561, "pelajaran": "ARKM SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-05T21:57:45.553293+00:00", "simbol": "ARKM", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.04470868, "harga_kini": 0.056, "entry": 0.0561, "pelajaran": "ARKM SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-05T22:07:21.301467+00:00", "simbol": "U", "arah": "BUY", "level": "TP", "level_harga": 1.0007001, "harga_kini": 1.0008, "entry": 1.0005, "pelajaran": "U BUY menyentuh TP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-05T22:26:47.912836+00:00", "simbol": "U", "arah": "BUY", "level": "TP", "level_harga": 1.0007001, "harga_kini": 1.0008, "entry": 1.0005, "pelajaran": "U BUY menyentuh TP — vonis pasar datang, catat hasil"}
