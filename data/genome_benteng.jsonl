@@ -7012,3 +7012,4 @@
 {"waktu": "2026-12-06T03:27:52.972119+00:00", "simbol": "COMP", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 8.883754, "harga_kini": 11.49, "entry": 11.33, "pelajaran": "COMP SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-06T03:27:52.972131+00:00", "simbol": "BTC", "arah": "SELL", "level": "STOP", "level_harga": 83868.5, "harga_kini": 44546.28, "entry": 80150.56, "pelajaran": "BTC SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-06T03:27:52.972142+00:00", "simbol": "XRP", "arah": "SELL", "level": "STOP", "level_harga": 1.40684, "harga_kini": 0.7493, "entry": 1.3092, "pelajaran": "XRP SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-06T03:37:36.267866+00:00", "simbol": "STRK", "arah": "SELL", "level": "STOP", "level_harga": 0.0636113, "harga_kini": 0.06301, "entry": 0.04723, "pelajaran": "STRK SELL menyentuh STOP — vonis pasar datang, catat hasil"}
