@@ -7168,3 +7168,4 @@
 {"waktu": "2026-12-06T23:23:55.363405+00:00", "simbol": "DOT", "arah": "SELL", "level": "STOP", "level_harga": 1.15446, "harga_kini": 0.521, "entry": 1.012, "pelajaran": "DOT SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-06T23:23:55.363410+00:00", "simbol": "RLUSD", "arah": "BUY", "level": "STOP", "level_harga": 1.0008, "harga_kini": 1.0008, "entry": 1.0017, "pelajaran": "RLUSD BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-06T23:23:55.363415+00:00", "simbol": "PENGU", "arah": "SELL", "level": "STOP", "level_harga": 0.00845744, "harga_kini": 0.003482, "entry": 0.007546, "pelajaran": "PENGU SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-06T23:38:38.425783+00:00", "simbol": "RLUSD", "arah": "BUY", "level": "STOP", "level_harga": 1.0008, "harga_kini": 1.0008, "entry": 1.0017, "pelajaran": "RLUSD BUY menyentuh STOP — vonis pasar datang, catat hasil"}
