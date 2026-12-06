@@ -7034,3 +7034,4 @@
 {"waktu": "2026-12-06T07:26:06.482456+00:00", "simbol": "BERA", "arah": "SELL", "level": "TP", "level_harga": 0.05148352, "harga_kini": 0.057, "entry": 0.0568, "pelajaran": "BERA SELL menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-06T07:26:06.482497+00:00", "simbol": "BERA", "arah": "SELL", "level": "STOP", "level_harga": 0.06421808, "harga_kini": 0.057, "entry": 0.0568, "pelajaran": "BERA SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-06T07:26:06.482514+00:00", "simbol": "BERA", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.04907409, "harga_kini": 0.057, "entry": 0.0568, "pelajaran": "BERA SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-06T07:45:34.067300+00:00", "simbol": "STRK", "arah": "SELL", "level": "STOP", "level_harga": 0.0636113, "harga_kini": 0.06337, "entry": 0.04723, "pelajaran": "STRK SELL menyentuh STOP — vonis pasar datang, catat hasil"}
