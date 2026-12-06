@@ -7142,3 +7142,4 @@
 {"waktu": "2026-12-06T20:23:52.617731+00:00", "simbol": "STRK", "arah": "SELL", "level": "STOP", "level_harga": 0.0636113, "harga_kini": 0.06337, "entry": 0.04723, "pelajaran": "STRK SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-06T20:43:25.894454+00:00", "simbol": "HBAR", "arah": "SELL", "level": "TP", "level_harga": 0.03534781, "harga_kini": 0.05023, "entry": 0.05031, "pelajaran": "HBAR SELL menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-06T20:43:25.894498+00:00", "simbol": "HBAR", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.03009159, "harga_kini": 0.05023, "entry": 0.05031, "pelajaran": "HBAR SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-06T21:07:45.280103+00:00", "simbol": "STRK", "arah": "SELL", "level": "STOP", "level_harga": 0.0636113, "harga_kini": 0.0634, "entry": 0.04723, "pelajaran": "STRK SELL menyentuh STOP — vonis pasar datang, catat hasil"}
