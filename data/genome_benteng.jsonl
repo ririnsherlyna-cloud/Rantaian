@@ -7276,3 +7276,4 @@
 {"waktu": "2026-12-07T07:11:57.331980+00:00", "simbol": "JTO", "arah": "SELL", "level": "TP", "level_harga": 0.1444441, "harga_kini": 0.1612, "entry": 0.1613, "pelajaran": "JTO SELL menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-07T07:11:57.332019+00:00", "simbol": "JTO", "arah": "SELL", "level": "STOP", "level_harga": 0.1684456, "harga_kini": 0.1612, "entry": 0.1613, "pelajaran": "JTO SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-07T07:11:57.332029+00:00", "simbol": "JTO", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.1368969, "harga_kini": 0.1612, "entry": 0.1613, "pelajaran": "JTO SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-07T07:21:43.544440+00:00", "simbol": "PEPE", "arah": "BUY", "level": "STOP", "level_harga": 3.66943e-06, "harga_kini": 3.66e-06, "entry": 4.32e-06, "pelajaran": "PEPE BUY menyentuh STOP — vonis pasar datang, catat hasil"}
