@@ -7188,3 +7188,4 @@
 {"waktu": "2026-12-07T00:41:42.979737+00:00", "simbol": "STRK", "arah": "SELL", "level": "STOP", "level_harga": 0.0636113, "harga_kini": 0.05423, "entry": 0.04723, "pelajaran": "STRK SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-07T00:41:42.979742+00:00", "simbol": "SUI", "arah": "SELL", "level": "STOP", "level_harga": 1.02541, "harga_kini": 0.5874, "entry": 0.9184, "pelajaran": "SUI SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-07T00:41:42.979747+00:00", "simbol": "SNDKB", "arah": "SELL", "level": "STOP", "level_harga": 1439.89, "harga_kini": 102.25, "entry": 1270.66, "pelajaran": "SNDKB SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-07T00:56:25.562740+00:00", "simbol": "RLUSD", "arah": "BUY", "level": "STOP", "level_harga": 1.0008, "harga_kini": 1.0008, "entry": 1.0017, "pelajaran": "RLUSD BUY menyentuh STOP — vonis pasar datang, catat hasil"}
