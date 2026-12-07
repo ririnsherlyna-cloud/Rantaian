@@ -7415,3 +7415,4 @@
 {"waktu": "2026-12-07T19:07:18.644865+00:00", "simbol": "AERO", "arah": "SELL", "level": "STOP", "level_harga": 0.3380853, "harga_kini": 0.3159, "entry": 0.3165, "pelajaran": "AERO SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-07T19:07:18.644873+00:00", "simbol": "AERO", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.2926076, "harga_kini": 0.3159, "entry": 0.3165, "pelajaran": "AERO SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-07T19:07:18.644878+00:00", "simbol": "SOL", "arah": "SELL", "level": "STOP", "level_harga": 108.705, "harga_kini": 59.72, "entry": 100.95, "pelajaran": "SOL SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-07T22:54:10.147966+00:00", "simbol": "NIGHT", "arah": "SELL", "level": "STOP", "level_harga": 0.0456799, "harga_kini": 0.04561, "entry": 0.03979, "pelajaran": "NIGHT SELL menyentuh STOP — vonis pasar datang, catat hasil"}
