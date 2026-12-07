@@ -26,3 +26,5 @@
 {"waktu": "2026-11-16T20:19:40.596801+00:00", "peristiwa": "PULIH", "gap_menit": 49.2, "lapis_penjinak": "benteng-abadi", "message_id": 19626}
 {"waktu": "2026-11-25T19:38:09.009951+00:00", "peristiwa": "MATI-terdeteksi", "gap_menit": 226.5, "lapis_penjinak": "benteng-abadi", "status_kirim": "menyusul"}
 {"waktu": "2026-11-25T19:38:41.438419+00:00", "peristiwa": "PULIH", "gap_menit": 226.5, "lapis_penjinak": "benteng-abadi", "message_id": 38333}
+{"waktu": "2026-12-07T22:08:49.312223+00:00", "peristiwa": "MATI-terdeteksi", "gap_menit": 177.1, "lapis_penjinak": "benteng-abadi", "status_kirim": "menyusul"}
+{"waktu": "2026-12-07T22:09:18.576693+00:00", "peristiwa": "PULIH", "gap_menit": 177.1, "lapis_penjinak": "benteng-abadi", "message_id": 64224}
