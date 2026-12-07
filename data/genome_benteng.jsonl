@@ -7266,3 +7266,4 @@
 {"waktu": "2026-12-07T06:18:16.341355+00:00", "simbol": "XPL", "arah": "SELL", "level": "TP", "level_harga": 0.020878, "harga_kini": 0.02379, "entry": 0.02369, "pelajaran": "XPL SELL menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-07T06:18:16.341399+00:00", "simbol": "XPL", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.01963889, "harga_kini": 0.02379, "entry": 0.02369, "pelajaran": "XPL SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-07T06:18:16.341410+00:00", "simbol": "CRCLB", "arah": "SELL", "level": "STOP", "level_harga": 89.9436, "harga_kini": 45.09, "entry": 80.41, "pelajaran": "CRCLB SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-07T06:37:50.780268+00:00", "simbol": "PEPE", "arah": "BUY", "level": "STOP", "level_harga": 3.66943e-06, "harga_kini": 3.65e-06, "entry": 4.32e-06, "pelajaran": "PEPE BUY menyentuh STOP — vonis pasar datang, catat hasil"}
