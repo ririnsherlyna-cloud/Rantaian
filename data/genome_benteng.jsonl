@@ -7227,3 +7227,4 @@
 {"waktu": "2026-12-07T02:49:03.646714+00:00", "simbol": "RLUSD", "arah": "BUY", "level": "STOP", "level_harga": 1.0008, "harga_kini": 1.0008, "entry": 1.0017, "pelajaran": "RLUSD BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-07T02:49:03.646725+00:00", "simbol": "SUI", "arah": "SELL", "level": "STOP", "level_harga": 1.02541, "harga_kini": 0.5927, "entry": 0.9184, "pelajaran": "SUI SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-07T02:49:03.646735+00:00", "simbol": "BTC", "arah": "SELL", "level": "STOP", "level_harga": 83868.5, "harga_kini": 47092.82, "entry": 80150.56, "pelajaran": "BTC SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-07T02:58:46.385953+00:00", "simbol": "RLUSD", "arah": "BUY", "level": "STOP", "level_harga": 1.0008, "harga_kini": 1.0008, "entry": 1.0017, "pelajaran": "RLUSD BUY menyentuh STOP — vonis pasar datang, catat hasil"}
