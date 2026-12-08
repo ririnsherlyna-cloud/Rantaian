@@ -7464,3 +7464,4 @@
 {"waktu": "2026-12-08T03:27:49.627126+00:00", "simbol": "BB", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.0008754195, "harga_kini": 0.00475, "entry": 0.00473, "pelajaran": "BB SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-08T03:27:49.627136+00:00", "simbol": "CRCLB", "arah": "SELL", "level": "STOP", "level_harga": 89.9436, "harga_kini": 45.37, "entry": 80.41, "pelajaran": "CRCLB SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-08T03:27:49.627144+00:00", "simbol": "ADA", "arah": "SELL", "level": "STOP", "level_harga": 0.227953, "harga_kini": 0.128, "entry": 0.2067, "pelajaran": "ADA SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-08T03:37:36.799680+00:00", "simbol": "RLUSD", "arah": "BUY", "level": "STOP", "level_harga": 1.0008, "harga_kini": 1.0008, "entry": 1.0017, "pelajaran": "RLUSD BUY menyentuh STOP — vonis pasar datang, catat hasil"}
