@@ -7641,3 +7641,4 @@
 {"waktu": "2026-12-08T11:42:59.599200+00:00", "simbol": "FTM", "arah": "SELL", "level": "STOP", "level_harga": 0.7204519, "harga_kini": 0.6994, "entry": 0.6994, "pelajaran": "FTM SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-08T11:42:59.599212+00:00", "simbol": "FTM", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.6738038, "harga_kini": 0.6994, "entry": 0.6994, "pelajaran": "FTM SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-08T11:42:59.599220+00:00", "simbol": "NVDAB", "arah": "SELL", "level": "STOP", "level_harga": 227.503, "harga_kini": 133.9, "entry": 216.91, "pelajaran": "NVDAB SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-08T12:07:36.882943+00:00", "simbol": "ZAMA", "arah": "SELL", "level": "STOP", "level_harga": 0.085982, "harga_kini": 0.04564, "entry": 0.07187, "pelajaran": "ZAMA SELL menyentuh STOP — vonis pasar datang, catat hasil"}
