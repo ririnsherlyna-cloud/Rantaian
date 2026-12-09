@@ -8127,3 +8127,4 @@
 {"waktu": "2026-12-09T18:18:51.749223+00:00", "simbol": "PEPE", "arah": "BUY", "level": "STOP", "level_harga": 3.66943e-06, "harga_kini": 3.65e-06, "entry": 4.32e-06, "pelajaran": "PEPE BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-09T18:18:51.749231+00:00", "simbol": "BTC", "arah": "SELL", "level": "STOP", "level_harga": 83868.5, "harga_kini": 50832.77, "entry": 80150.56, "pelajaran": "BTC SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-09T18:18:51.749238+00:00", "simbol": "TRUMP", "arah": "SELL", "level": "STOP", "level_harga": 1.91151, "harga_kini": 0.746, "entry": 1.704, "pelajaran": "TRUMP SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-09T18:43:16.088922+00:00", "simbol": "HBAR", "arah": "SELL", "level": "STOP", "level_harga": 0.0854243, "harga_kini": 0.04804, "entry": 0.07735, "pelajaran": "HBAR SELL menyentuh STOP — vonis pasar datang, catat hasil"}
