@@ -8298,3 +8298,4 @@
 {"waktu": "2026-12-10T14:28:37.676975+00:00", "simbol": "DASH", "arah": "SELL", "level": "TP", "level_harga": 26.94078, "harga_kini": 29.11, "entry": 29.1, "pelajaran": "DASH SELL menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-10T14:28:37.677020+00:00", "simbol": "DASH", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 25.94128, "harga_kini": 29.11, "entry": 29.1, "pelajaran": "DASH SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-10T14:28:37.677030+00:00", "simbol": "STRK", "arah": "SELL", "level": "STOP", "level_harga": 0.0636113, "harga_kini": 0.04231, "entry": 0.04723, "pelajaran": "STRK SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-10T14:38:20.108296+00:00", "simbol": "PEPE", "arah": "BUY", "level": "STOP", "level_harga": 3.66943e-06, "harga_kini": 3.66e-06, "entry": 4.32e-06, "pelajaran": "PEPE BUY menyentuh STOP — vonis pasar datang, catat hasil"}
