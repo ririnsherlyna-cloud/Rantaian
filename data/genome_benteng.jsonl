@@ -8287,3 +8287,4 @@
 {"waktu": "2026-12-10T12:26:16.763419+00:00", "simbol": "UNI", "arah": "SELL", "level": "STOP", "level_harga": 8.12697, "harga_kini": 3.899, "entry": 7.156, "pelajaran": "UNI SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-10T12:55:37.735959+00:00", "simbol": "CHIP", "arah": "SELL", "level": "TP", "level_harga": 0.01619932, "harga_kini": 0.02102, "entry": 0.02097, "pelajaran": "CHIP SELL menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-10T12:55:37.736005+00:00", "simbol": "CHIP", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.01435665, "harga_kini": 0.02102, "entry": 0.02097, "pelajaran": "CHIP SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-10T13:20:06.753828+00:00", "simbol": "STRK", "arah": "SELL", "level": "STOP", "level_harga": 0.0636113, "harga_kini": 0.04219, "entry": 0.04723, "pelajaran": "STRK SELL menyentuh STOP — vonis pasar datang, catat hasil"}
