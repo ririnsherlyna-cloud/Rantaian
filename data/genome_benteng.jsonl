@@ -8300,3 +8300,4 @@
 {"waktu": "2026-12-10T14:28:37.677030+00:00", "simbol": "STRK", "arah": "SELL", "level": "STOP", "level_harga": 0.0636113, "harga_kini": 0.04231, "entry": 0.04723, "pelajaran": "STRK SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-10T14:38:20.108296+00:00", "simbol": "PEPE", "arah": "BUY", "level": "STOP", "level_harga": 3.66943e-06, "harga_kini": 3.66e-06, "entry": 4.32e-06, "pelajaran": "PEPE BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-10T14:53:09.040238+00:00", "simbol": "CRCLB", "arah": "SELL", "level": "STOP", "level_harga": 89.9436, "harga_kini": 48.81, "entry": 80.41, "pelajaran": "CRCLB SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-10T15:03:19.095780+00:00", "simbol": "PEPE", "arah": "BUY", "level": "STOP", "level_harga": 3.66943e-06, "harga_kini": 3.64e-06, "entry": 4.32e-06, "pelajaran": "PEPE BUY menyentuh STOP — vonis pasar datang, catat hasil"}
