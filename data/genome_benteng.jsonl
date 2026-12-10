@@ -8211,3 +8211,4 @@
 {"waktu": "2026-12-10T05:01:19.154343+00:00", "simbol": "KAT", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.001821527, "harga_kini": 0.00256, "entry": 0.00258, "pelajaran": "KAT SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-10T05:01:19.154356+00:00", "simbol": "SOL", "arah": "SELL", "level": "STOP", "level_harga": 108.705, "harga_kini": 60.9, "entry": 100.95, "pelajaran": "SOL SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-10T05:01:19.154367+00:00", "simbol": "XAUT", "arah": "SELL", "level": "STOP", "level_harga": 4095.96, "harga_kini": 3780.71, "entry": 4007.41, "pelajaran": "XAUT SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-10T05:25:39.351321+00:00", "simbol": "AAVE", "arah": "SELL", "level": "STOP", "level_harga": 152.307, "harga_kini": 92.55, "entry": 135.85, "pelajaran": "AAVE SELL menyentuh STOP — vonis pasar datang, catat hasil"}
