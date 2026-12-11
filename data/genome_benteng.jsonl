@@ -8466,3 +8466,4 @@
 {"waktu": "2026-12-11T07:39:37.302104+00:00", "simbol": "EUL", "arah": "SELL", "level": "TP", "level_harga": 0.6797646, "harga_kini": 0.72, "entry": 0.723, "pelajaran": "EUL SELL menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-11T07:39:37.302149+00:00", "simbol": "EUL", "arah": "SELL", "level": "STOP", "level_harga": 0.7712241, "harga_kini": 0.72, "entry": 0.723, "pelajaran": "EUL SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-11T07:39:37.302166+00:00", "simbol": "EUL", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.6594396, "harga_kini": 0.72, "entry": 0.723, "pelajaran": "EUL SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-11T07:44:41.032500+00:00", "simbol": "RLUSD", "arah": "BUY", "level": "STOP", "level_harga": 1.0008, "harga_kini": 1.0008, "entry": 1.0017, "pelajaran": "RLUSD BUY menyentuh STOP — vonis pasar datang, catat hasil"}
