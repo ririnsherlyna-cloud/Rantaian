@@ -8495,3 +8495,4 @@
 {"waktu": "2026-12-11T10:45:40.048546+00:00", "simbol": "HEI", "arah": "SELL", "level": "STOP", "level_harga": 0.05430954, "harga_kini": 0.0413, "entry": 0.0411, "pelajaran": "HEI SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-11T10:45:40.048559+00:00", "simbol": "HEI", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.02761208, "harga_kini": 0.0413, "entry": 0.0411, "pelajaran": "HEI SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-11T10:45:40.048568+00:00", "simbol": "U", "arah": "BUY", "level": "TP", "level_harga": 1.0007001, "harga_kini": 1.0008, "entry": 1.0005, "pelajaran": "U BUY menyentuh TP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-11T10:55:25.985902+00:00", "simbol": "U", "arah": "BUY", "level": "TP", "level_harga": 1.0007001, "harga_kini": 1.0008, "entry": 1.0005, "pelajaran": "U BUY menyentuh TP — vonis pasar datang, catat hasil"}
