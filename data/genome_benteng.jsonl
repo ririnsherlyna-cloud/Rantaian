@@ -8456,3 +8456,4 @@
 {"waktu": "2026-12-11T06:50:59.869146+00:00", "simbol": "BABY", "arah": "SELL", "level": "TP", "level_harga": 0.004606776, "harga_kini": 0.00596, "entry": 0.00654, "pelajaran": "BABY SELL menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-11T06:50:59.869186+00:00", "simbol": "BABY", "arah": "SELL", "level": "STOP", "level_harga": 0.00663156, "harga_kini": 0.00596, "entry": 0.00654, "pelajaran": "BABY SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-11T06:50:59.869201+00:00", "simbol": "BABY", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.003925895, "harga_kini": 0.00596, "entry": 0.00654, "pelajaran": "BABY SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-11T07:00:44.068588+00:00", "simbol": "RLUSD", "arah": "BUY", "level": "STOP", "level_harga": 1.0008, "harga_kini": 1.0008, "entry": 1.0017, "pelajaran": "RLUSD BUY menyentuh STOP — vonis pasar datang, catat hasil"}
