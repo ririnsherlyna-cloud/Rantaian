@@ -8743,3 +8743,4 @@
 {"waktu": "2026-12-11T18:31:01.601662+00:00", "simbol": "NIGHT", "arah": "SELL", "level": "POWER MAX AMBISIUS", "level_harga": 0.03914545, "harga_kini": 0.0401, "entry": 0.03979, "pelajaran": "NIGHT SELL menyentuh POWER MAX AMBISIUS — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-11T18:31:01.601676+00:00", "simbol": "ONDO", "arah": "SELL", "level": "STOP", "level_harga": 0.470029, "harga_kini": 0.2207, "entry": 0.4159, "pelajaran": "ONDO SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-11T18:45:43.899293+00:00", "simbol": "RLUSD", "arah": "BUY", "level": "STOP", "level_harga": 1.0008, "harga_kini": 1.0008, "entry": 1.0017, "pelajaran": "RLUSD BUY menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-11T18:50:36.867200+00:00", "simbol": "U", "arah": "BUY", "level": "TP", "level_harga": 1.0007001, "harga_kini": 1.0008, "entry": 1.0005, "pelajaran": "U BUY menyentuh TP — vonis pasar datang, catat hasil"}
