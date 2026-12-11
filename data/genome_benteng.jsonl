@@ -8487,3 +8487,4 @@
 {"waktu": "2026-12-11T09:51:46.438445+00:00", "simbol": "MON", "arah": "SELL", "level": "TP", "level_harga": 0.00553496, "harga_kini": 0.006408, "entry": 0.006436, "pelajaran": "MON SELL menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-11T09:51:46.438487+00:00", "simbol": "MON", "arah": "SELL", "level": "STOP", "level_harga": 0.007524971, "harga_kini": 0.006408, "entry": 0.006436, "pelajaran": "MON SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-11T09:51:46.438498+00:00", "simbol": "MON", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.005147513, "harga_kini": 0.006408, "entry": 0.006436, "pelajaran": "MON SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-11T09:56:37.691539+00:00", "simbol": "U", "arah": "BUY", "level": "TP", "level_harga": 1.0007001, "harga_kini": 1.0008, "entry": 1.0005, "pelajaran": "U BUY menyentuh TP — vonis pasar datang, catat hasil"}
