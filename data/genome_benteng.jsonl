@@ -8758,3 +8758,4 @@
 {"waktu": "2026-12-11T20:43:03.905924+00:00", "simbol": "CRV", "arah": "SELL", "level": "TP", "level_harga": 0.1179953, "harga_kini": 0.1282, "entry": 0.1282, "pelajaran": "CRV SELL menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-11T20:43:03.905973+00:00", "simbol": "CRV", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.1132991, "harga_kini": 0.1282, "entry": 0.1282, "pelajaran": "CRV SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-11T20:43:03.905992+00:00", "simbol": "BNB", "arah": "BUY", "level": "STOP", "level_harga": 709.419, "harga_kini": 443.36, "entry": 742.88, "pelajaran": "BNB BUY menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-11T20:57:30.071106+00:00", "simbol": "U", "arah": "BUY", "level": "TP", "level_harga": 1.0007001, "harga_kini": 1.0008, "entry": 1.0005, "pelajaran": "U BUY menyentuh TP — vonis pasar datang, catat hasil"}
