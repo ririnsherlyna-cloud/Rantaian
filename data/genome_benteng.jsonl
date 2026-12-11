@@ -8429,3 +8429,4 @@
 {"waktu": "2026-12-11T04:44:04.820076+00:00", "simbol": "RLUSD", "arah": "BUY", "level": "STOP", "level_harga": 1.0008, "harga_kini": 1.0008, "entry": 1.0017, "pelajaran": "RLUSD BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-11T04:44:04.820124+00:00", "simbol": "U", "arah": "BUY", "level": "JUAL AMBISIUS", "level_harga": 1.0009, "harga_kini": 1.0009, "entry": 1.0005, "pelajaran": "U BUY menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-11T04:58:33.059883+00:00", "simbol": "RLUSD", "arah": "BUY", "level": "STOP", "level_harga": 1.0008, "harga_kini": 1.0008, "entry": 1.0017, "pelajaran": "RLUSD BUY menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-11T05:08:11.326007+00:00", "simbol": "U", "arah": "BUY", "level": "JUAL AMBISIUS", "level_harga": 1.0009, "harga_kini": 1.0009, "entry": 1.0005, "pelajaran": "U BUY menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
