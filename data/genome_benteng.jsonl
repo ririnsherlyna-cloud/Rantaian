@@ -9028,3 +9028,4 @@
 {"waktu": "2026-12-12T23:41:29.272154+00:00", "simbol": "ZEC", "arah": "SELL", "level": "STOP", "level_harga": 749.4846, "harga_kini": 715.38, "entry": 716.73, "pelajaran": "ZEC SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-12T23:41:29.272164+00:00", "simbol": "ZEC", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 684.7997, "harga_kini": 715.38, "entry": 716.73, "pelajaran": "ZEC SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-12T23:41:29.272171+00:00", "simbol": "NVDAB", "arah": "SELL", "level": "STOP", "level_harga": 227.503, "harga_kini": 127.5, "entry": 216.91, "pelajaran": "NVDAB SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-12T23:56:09.152639+00:00", "simbol": "NIGHT", "arah": "SELL", "level": "TP", "level_harga": 0.0383066288, "harga_kini": 0.03843, "entry": 0.03979, "pelajaran": "NIGHT SELL menyentuh TP — vonis pasar datang, catat hasil"}
