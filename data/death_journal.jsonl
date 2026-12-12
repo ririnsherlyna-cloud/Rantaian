@@ -30,3 +30,5 @@
 {"waktu": "2026-12-07T22:09:18.576693+00:00", "peristiwa": "PULIH", "gap_menit": 177.1, "lapis_penjinak": "benteng-abadi", "message_id": 64224}
 {"waktu": "2026-12-11T01:58:09.604675+00:00", "peristiwa": "MATI-terdeteksi", "gap_menit": 530.7, "lapis_penjinak": "benteng-abadi", "status_kirim": "menyusul"}
 {"waktu": "2026-12-11T01:58:49.933478+00:00", "peristiwa": "PULIH", "gap_menit": 530.7, "lapis_penjinak": "benteng-abadi", "message_id": 69990}
+{"waktu": "2026-12-12T09:25:03.177374+00:00", "peristiwa": "MATI-terdeteksi", "gap_menit": 694.4, "lapis_penjinak": "benteng-abadi", "status_kirim": "menyusul"}
+{"waktu": "2026-12-12T09:25:36.542351+00:00", "peristiwa": "PULIH", "gap_menit": 694.4, "lapis_penjinak": "benteng-abadi", "message_id": 72534}
