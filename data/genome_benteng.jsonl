@@ -9089,3 +9089,4 @@
 {"waktu": "2026-12-13T04:15:11.202541+00:00", "simbol": "ARB", "arah": "SELL", "level": "STOP", "level_harga": 0.195427, "harga_kini": 0.099, "entry": 0.1688, "pelajaran": "ARB SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-13T04:15:11.202589+00:00", "simbol": "ENA", "arah": "BUY", "level": "STOP", "level_harga": 0.171856, "harga_kini": 0.098, "entry": 0.2072, "pelajaran": "ENA BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-13T04:44:12.460407+00:00", "simbol": "WLD", "arah": "SELL", "level": "STOP", "level_harga": 0.538153, "harga_kini": 0.2032, "entry": 0.4449, "pelajaran": "WLD SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-13T05:08:48.997975+00:00", "simbol": "ENA", "arah": "BUY", "level": "STOP", "level_harga": 0.171856, "harga_kini": 0.0994, "entry": 0.2072, "pelajaran": "ENA BUY menyentuh STOP — vonis pasar datang, catat hasil"}
