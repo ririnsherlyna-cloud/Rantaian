@@ -9135,3 +9135,4 @@
 {"waktu": "2026-12-13T12:30:28.838628+00:00", "simbol": "RAY", "arah": "SELL", "level": "TP", "level_harga": 1.081454, "harga_kini": 1.106, "entry": 1.1068, "pelajaran": "RAY SELL menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-13T12:30:28.838664+00:00", "simbol": "RAY", "arah": "SELL", "level": "STOP", "level_harga": 1.134913, "harga_kini": 1.106, "entry": 1.1068, "pelajaran": "RAY SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-13T12:30:28.838672+00:00", "simbol": "RAY", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 1.069072, "harga_kini": 1.106, "entry": 1.1068, "pelajaran": "RAY SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-13T12:40:07.823295+00:00", "simbol": "NIGHT", "arah": "SELL", "level": "TP", "level_harga": 0.0383066288, "harga_kini": 0.03851, "entry": 0.03979, "pelajaran": "NIGHT SELL menyentuh TP — vonis pasar datang, catat hasil"}
