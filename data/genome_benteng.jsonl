@@ -9151,3 +9151,4 @@
 {"waktu": "2026-12-13T13:53:10.676492+00:00", "simbol": "STX", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.1913841, "harga_kini": 0.1991, "entry": 0.2, "pelajaran": "STX SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-13T13:53:10.676499+00:00", "simbol": "SOL", "arah": "SELL", "level": "STOP", "level_harga": 108.705, "harga_kini": 57.5, "entry": 100.95, "pelajaran": "SOL SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-13T13:53:10.676506+00:00", "simbol": "ETH", "arah": "SELL", "level": "STOP", "level_harga": 2499.21, "harga_kini": 1481.53, "entry": 2324.55, "pelajaran": "ETH SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-13T14:12:15.420245+00:00", "simbol": "PEPE", "arah": "BUY", "level": "STOP", "level_harga": 3.66943e-06, "harga_kini": 3.66e-06, "entry": 4.32e-06, "pelajaran": "PEPE BUY menyentuh STOP — vonis pasar datang, catat hasil"}
