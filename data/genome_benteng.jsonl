@@ -9423,3 +9423,4 @@
 {"waktu": "2026-12-14T05:44:47.913601+00:00", "simbol": "PREDICT", "arah": "SELL", "level": "STOP", "level_harga": 0.9008528, "harga_kini": 0.713, "entry": 0.7127, "pelajaran": "PREDICT SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-14T05:44:47.913612+00:00", "simbol": "PREDICT", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.5520167, "harga_kini": 0.713, "entry": 0.7127, "pelajaran": "PREDICT SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-14T05:44:47.913620+00:00", "simbol": "U", "arah": "BUY", "level": "TP", "level_harga": 1.0007001, "harga_kini": 1.0008, "entry": 1.0005, "pelajaran": "U BUY menyentuh TP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-14T06:04:19.414105+00:00", "simbol": "U", "arah": "BUY", "level": "TP", "level_harga": 1.0007001, "harga_kini": 1.0008, "entry": 1.0005, "pelajaran": "U BUY menyentuh TP — vonis pasar datang, catat hasil"}
