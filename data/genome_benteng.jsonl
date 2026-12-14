@@ -9450,3 +9450,4 @@
 {"waktu": "2026-12-14T08:35:35.832495+00:00", "simbol": "PENGU", "arah": "SELL", "level": "STOP", "level_harga": 0.00845744, "harga_kini": 0.0032, "entry": 0.007546, "pelajaran": "PENGU SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-14T09:29:34.842159+00:00", "simbol": "ZRO", "arah": "SELL", "level": "TP", "level_harga": 0.615342, "harga_kini": 0.634, "entry": 0.637, "pelajaran": "ZRO SELL menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-14T09:29:34.842200+00:00", "simbol": "ZRO", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.6048812, "harga_kini": 0.634, "entry": 0.637, "pelajaran": "ZRO SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-14T09:34:25.472937+00:00", "simbol": "MAGIC", "arah": "SELL", "level": "TP", "level_harga": 0.07797491999999999, "harga_kini": 0.0782, "entry": 0.0822, "pelajaran": "MAGIC SELL menyentuh TP — vonis pasar datang, catat hasil"}
