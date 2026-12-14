@@ -9411,3 +9411,4 @@
 {"waktu": "2026-12-14T04:26:46.867268+00:00", "simbol": "PEPE", "arah": "BUY", "level": "STOP", "level_harga": 3.66943e-06, "harga_kini": 3.66e-06, "entry": 4.32e-06, "pelajaran": "PEPE BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-14T04:26:46.867277+00:00", "simbol": "SPCXB", "arah": "SELL", "level": "STOP", "level_harga": 162.538, "harga_kini": 144.28, "entry": 148.25, "pelajaran": "SPCXB SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-14T04:26:46.867286+00:00", "simbol": "MUBARAK", "arah": "SELL", "level": "STOP", "level_harga": 0.0603354, "harga_kini": 0.02706, "entry": 0.05132, "pelajaran": "MUBARAK SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-14T04:36:30.094844+00:00", "simbol": "PEPE", "arah": "BUY", "level": "STOP", "level_harga": 3.66943e-06, "harga_kini": 3.66e-06, "entry": 4.32e-06, "pelajaran": "PEPE BUY menyentuh STOP — vonis pasar datang, catat hasil"}
