@@ -9815,3 +9815,4 @@
 {"waktu": "2026-12-15T09:01:05.660452+00:00", "simbol": "ICP", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 1.266718, "harga_kini": 1.391, "entry": 1.384, "pelajaran": "ICP SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-15T09:01:05.660465+00:00", "simbol": "RLUSD", "arah": "BUY", "level": "STOP", "level_harga": 1.0008, "harga_kini": 1.0008, "entry": 1.0017, "pelajaran": "RLUSD BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-15T09:01:05.660475+00:00", "simbol": "SPCXB", "arah": "SELL", "level": "TP", "level_harga": 146.871275, "harga_kini": 146.97, "entry": 148.25, "pelajaran": "SPCXB SELL menyentuh TP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-15T09:15:56.147690+00:00", "simbol": "U", "arah": "BUY", "level": "TP", "level_harga": 1.0007001, "harga_kini": 1.0008, "entry": 1.0005, "pelajaran": "U BUY menyentuh TP — vonis pasar datang, catat hasil"}
