@@ -9810,3 +9810,4 @@
 {"waktu": "2026-12-15T08:36:27.023042+00:00", "simbol": "ZEC", "arah": "SELL", "level": "TP", "level_harga": 554.2386, "harga_kini": 623.56, "entry": 622.95, "pelajaran": "ZEC SELL menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-15T08:36:27.023091+00:00", "simbol": "ZEC", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 523.6724, "harga_kini": 623.56, "entry": 622.95, "pelajaran": "ZEC SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-15T08:46:18.233947+00:00", "simbol": "RLUSD", "arah": "BUY", "level": "STOP", "level_harga": 1.0008, "harga_kini": 1.0008, "entry": 1.0017, "pelajaran": "RLUSD BUY menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-15T08:56:17.374120+00:00", "simbol": "U", "arah": "BUY", "level": "TP", "level_harga": 1.0007001, "harga_kini": 1.0008, "entry": 1.0005, "pelajaran": "U BUY menyentuh TP — vonis pasar datang, catat hasil"}
