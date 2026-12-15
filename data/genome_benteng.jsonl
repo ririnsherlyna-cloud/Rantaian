@@ -9870,3 +9870,4 @@
 {"waktu": "2026-12-15T13:15:54.134715+00:00", "simbol": "WIF", "arah": "SELL", "level": "STOP", "level_harga": 0.1148199, "harga_kini": 0.1036, "entry": 0.1039, "pelajaran": "WIF SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-15T13:15:54.134727+00:00", "simbol": "WIF", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.09268121, "harga_kini": 0.1036, "entry": 0.1039, "pelajaran": "WIF SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-15T13:25:43.497981+00:00", "simbol": "U", "arah": "BUY", "level": "JUAL AMBISIUS", "level_harga": 1.0009, "harga_kini": 1.0009, "entry": 1.0005, "pelajaran": "U BUY menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-15T13:40:26.693839+00:00", "simbol": "XAUT", "arah": "SELL", "level": "STOP", "level_harga": 4095.96, "harga_kini": 3684.98, "entry": 4007.41, "pelajaran": "XAUT SELL menyentuh STOP — vonis pasar datang, catat hasil"}
