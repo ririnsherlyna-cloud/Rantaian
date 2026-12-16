@@ -10182,3 +10182,4 @@
 {"waktu": "2026-12-16T02:24:52.176853+00:00", "simbol": "FF", "arah": "SELL", "level": "TP", "level_harga": 0.03320956, "harga_kini": 0.03636, "entry": 0.03641, "pelajaran": "FF SELL menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-16T02:24:52.176897+00:00", "simbol": "FF", "arah": "SELL", "level": "STOP", "level_harga": 0.03973423, "harga_kini": 0.03636, "entry": 0.03641, "pelajaran": "FF SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-16T02:24:52.176911+00:00", "simbol": "FF", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.03175, "harga_kini": 0.03636, "entry": 0.03641, "pelajaran": "FF SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-16T02:39:23.136304+00:00", "simbol": "U", "arah": "BUY", "level": "JUAL AMBISIUS", "level_harga": 1.0009, "harga_kini": 1.0009, "entry": 1.0005, "pelajaran": "U BUY menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
