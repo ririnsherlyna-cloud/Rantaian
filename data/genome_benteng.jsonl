@@ -10376,3 +10376,4 @@
 {"waktu": "2026-12-17T06:08:20.973988+00:00", "simbol": "FF", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.03011882, "harga_kini": 0.03977, "entry": 0.03991, "pelajaran": "FF SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-17T06:08:20.973998+00:00", "simbol": "WLD", "arah": "SELL", "level": "STOP", "level_harga": 0.538153, "harga_kini": 0.1957, "entry": 0.4449, "pelajaran": "WLD SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-17T06:08:20.974005+00:00", "simbol": "ONDO", "arah": "SELL", "level": "STOP", "level_harga": 0.470029, "harga_kini": 0.208, "entry": 0.4159, "pelajaran": "ONDO SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-17T06:32:37.308412+00:00", "simbol": "VTHO", "arah": "SELL", "level": "STOP", "level_harga": 0.000660786, "harga_kini": 0.000342, "entry": 0.000574, "pelajaran": "VTHO SELL menyentuh STOP — vonis pasar datang, catat hasil"}
