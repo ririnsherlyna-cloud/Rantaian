@@ -10636,3 +10636,4 @@
 {"waktu": "2026-12-17T17:31:22.203204+00:00", "simbol": "U", "arah": "BUY", "level": "JUAL AMBISIUS", "level_harga": 1.0009, "harga_kini": 1.0009, "entry": 1.0005, "pelajaran": "U BUY menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-17T17:41:09.861676+00:00", "simbol": "ARB", "arah": "SELL", "level": "STOP", "level_harga": 0.195427, "harga_kini": 0.1069, "entry": 0.1688, "pelajaran": "ARB SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-17T17:41:09.861714+00:00", "simbol": "XAUT", "arah": "SELL", "level": "STOP", "level_harga": 4095.96, "harga_kini": 3691.05, "entry": 4007.41, "pelajaran": "XAUT SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-17T17:50:53.808763+00:00", "simbol": "U", "arah": "BUY", "level": "JUAL AMBISIUS", "level_harga": 1.0009, "harga_kini": 1.0009, "entry": 1.0005, "pelajaran": "U BUY menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
