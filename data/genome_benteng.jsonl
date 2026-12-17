@@ -10447,3 +10447,4 @@
 {"waktu": "2026-12-17T14:33:48.975383+00:00", "simbol": "SOL", "arah": "SELL", "level": "TP", "level_harga": 54.23709, "harga_kini": 56.73, "entry": 56.68, "pelajaran": "SOL SELL menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-17T14:33:48.975425+00:00", "simbol": "SOL", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 53.06828, "harga_kini": 56.73, "entry": 56.68, "pelajaran": "SOL SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-17T14:33:48.975435+00:00", "simbol": "HBAR", "arah": "SELL", "level": "STOP", "level_harga": 0.0854243, "harga_kini": 0.04631, "entry": 0.07735, "pelajaran": "HBAR SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-17T14:43:32.130866+00:00", "simbol": "ARK", "arah": "SELL", "level": "STOP", "level_harga": 0.198287, "harga_kini": 0.1382, "entry": 0.1587, "pelajaran": "ARK SELL menyentuh STOP — vonis pasar datang, catat hasil"}
