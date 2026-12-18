@@ -10713,3 +10713,4 @@
 {"waktu": "2026-12-18T13:32:01.591402+00:00", "simbol": "SPCXB", "arah": "SELL", "level": "STOP", "level_harga": 162.538, "harga_kini": 153.07, "entry": 148.25, "pelajaran": "SPCXB SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-18T13:51:56.310340+00:00", "simbol": "ONDO", "arah": "SELL", "level": "TP", "level_harga": 0.1950427, "harga_kini": 0.2031, "entry": 0.2037, "pelajaran": "ONDO SELL menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-18T13:51:56.310374+00:00", "simbol": "ONDO", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.1908981, "harga_kini": 0.2031, "entry": 0.2037, "pelajaran": "ONDO SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-18T14:36:56.595432+00:00", "simbol": "AXTIB", "arah": "BUY", "level": "TP", "level_harga": 39.65649, "harga_kini": 39.82, "entry": 38.26, "pelajaran": "AXTIB BUY menyentuh TP — vonis pasar datang, catat hasil"}
