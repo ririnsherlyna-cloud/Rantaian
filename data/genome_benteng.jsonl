@@ -10681,3 +10681,4 @@
 {"waktu": "2026-12-18T04:27:52.346006+00:00", "simbol": "INJ", "arah": "BUY", "level": "STOP", "level_harga": 6.54909, "harga_kini": 4.775, "entry": 8.058, "pelajaran": "INJ BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-18T05:46:56.264293+00:00", "simbol": "ENA", "arah": "BUY", "level": "STOP", "level_harga": 0.171856, "harga_kini": 0.1167, "entry": 0.2072, "pelajaran": "ENA BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-18T05:46:56.264335+00:00", "simbol": "ARK", "arah": "SELL", "level": "STOP", "level_harga": 0.198287, "harga_kini": 0.1337, "entry": 0.1587, "pelajaran": "ARK SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-18T06:11:38.155748+00:00", "simbol": "ZRO", "arah": "SELL", "level": "STOP", "level_harga": 2.01443, "harga_kini": 0.659, "entry": 1.63, "pelajaran": "ZRO SELL menyentuh STOP — vonis pasar datang, catat hasil"}
