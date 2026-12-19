@@ -10960,3 +10960,4 @@
 {"waktu": "2026-12-19T03:11:15.110838+00:00", "simbol": "ARK", "arah": "SELL", "level": "STOP", "level_harga": 0.198287, "harga_kini": 0.1325, "entry": 0.1587, "pelajaran": "ARK SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-19T03:31:11.013019+00:00", "simbol": "STRK", "arah": "SELL", "level": "TP", "level_harga": 0.04568625, "harga_kini": 0.04586, "entry": 0.04723, "pelajaran": "STRK SELL menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-19T03:31:11.013060+00:00", "simbol": "NIGHT", "arah": "SELL", "level": "TP", "level_harga": 0.0383066288, "harga_kini": 0.03844, "entry": 0.03979, "pelajaran": "NIGHT SELL menyentuh TP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-19T03:41:05.863175+00:00", "simbol": "STRK", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.0460445, "harga_kini": 0.04605, "entry": 0.04723, "pelajaran": "STRK SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
