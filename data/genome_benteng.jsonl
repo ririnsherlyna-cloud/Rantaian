@@ -11053,3 +11053,4 @@
 {"waktu": "2026-12-19T14:46:47.360784+00:00", "simbol": "MAGIC", "arah": "SELL", "level": "STOP", "level_harga": 0.100753, "harga_kini": 0.081, "entry": 0.0822, "pelajaran": "MAGIC SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-19T14:46:47.360791+00:00", "simbol": "ARB", "arah": "SELL", "level": "STOP", "level_harga": 0.195427, "harga_kini": 0.1096, "entry": 0.1688, "pelajaran": "ARB SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-19T14:51:37.944823+00:00", "simbol": "STRK", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.0460445, "harga_kini": 0.04614, "entry": 0.04723, "pelajaran": "STRK SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-19T14:56:37.741723+00:00", "simbol": "NIGHT", "arah": "SELL", "level": "TP", "level_harga": 0.0383066288, "harga_kini": 0.03833, "entry": 0.03979, "pelajaran": "NIGHT SELL menyentuh TP — vonis pasar datang, catat hasil"}
