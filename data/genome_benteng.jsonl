@@ -11044,3 +11044,4 @@
 {"waktu": "2026-12-19T13:02:08.255687+00:00", "simbol": "MAGIC", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.0803587, "harga_kini": 0.0804, "entry": 0.0822, "pelajaran": "MAGIC SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-19T13:31:49.522425+00:00", "simbol": "ZEC", "arah": "BUY", "level": "STOP", "level_harga": 1025.11, "harga_kini": 667.6, "entry": 1233.26, "pelajaran": "ZEC BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-19T13:31:49.522474+00:00", "simbol": "ARB", "arah": "SELL", "level": "STOP", "level_harga": 0.195427, "harga_kini": 0.1106, "entry": 0.1688, "pelajaran": "ARB SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-19T14:06:39.151043+00:00", "simbol": "NIGHT", "arah": "SELL", "level": "TP", "level_harga": 0.0383066288, "harga_kini": 0.03836, "entry": 0.03979, "pelajaran": "NIGHT SELL menyentuh TP — vonis pasar datang, catat hasil"}
