@@ -11284,3 +11284,4 @@
 {"waktu": "2026-12-19T19:30:33.434665+00:00", "simbol": "APT", "arah": "SELL", "level": "STOP", "level_harga": 0.815946, "harga_kini": 0.3745, "entry": 0.6982, "pelajaran": "APT SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-19T19:30:33.434704+00:00", "simbol": "LSK", "arah": "SELL", "level": "STOP", "level_harga": 0.197624, "harga_kini": 0.1241, "entry": 0.1603, "pelajaran": "LSK SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-19T19:30:33.434716+00:00", "simbol": "NEAR", "arah": "SELL", "level": "STOP", "level_harga": 5.33607, "harga_kini": 2.389, "entry": 4.51, "pelajaran": "NEAR SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-19T19:50:24.055498+00:00", "simbol": "ETH", "arah": "SELL", "level": "STOP", "level_harga": 2499.21, "harga_kini": 1548.44, "entry": 2324.55, "pelajaran": "ETH SELL menyentuh STOP — vonis pasar datang, catat hasil"}
