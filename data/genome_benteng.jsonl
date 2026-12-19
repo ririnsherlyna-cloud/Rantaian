@@ -11055,3 +11055,4 @@
 {"waktu": "2026-12-19T14:51:37.944823+00:00", "simbol": "STRK", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.0460445, "harga_kini": 0.04614, "entry": 0.04723, "pelajaran": "STRK SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-19T14:56:37.741723+00:00", "simbol": "NIGHT", "arah": "SELL", "level": "TP", "level_harga": 0.0383066288, "harga_kini": 0.03833, "entry": 0.03979, "pelajaran": "NIGHT SELL menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-19T15:06:45.635954+00:00", "simbol": "NIGHT", "arah": "SELL", "level": "TP", "level_harga": 0.0383066288, "harga_kini": 0.03837, "entry": 0.03979, "pelajaran": "NIGHT SELL menyentuh TP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-19T15:16:53.179467+00:00", "simbol": "TIA", "arah": "SELL", "level": "STOP", "level_harga": 0.67505, "harga_kini": 0.2553, "entry": 0.5468, "pelajaran": "TIA SELL menyentuh STOP — vonis pasar datang, catat hasil"}
