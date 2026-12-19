@@ -11151,3 +11151,4 @@
 {"waktu": "2026-12-19T16:12:10.493025+00:00", "simbol": "SOXLB", "arah": "SELL", "level": "STOP", "level_harga": 114.687, "harga_kini": 44.92, "entry": 92.88, "pelajaran": "SOXLB SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-19T16:12:10.493031+00:00", "simbol": "ONE", "arah": "SELL", "level": "STOP", "level_harga": 0.00154397, "harga_kini": 0.000893, "entry": 0.001302, "pelajaran": "ONE SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-19T16:12:10.493036+00:00", "simbol": "XAUUSDT", "arah": "BUY", "level": "STOP", "level_harga": 4037.1052687501, "harga_kini": 3657.75, "entry": 4057.800049, "pelajaran": "XAUUSDT BUY menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-19T16:17:15.156212+00:00", "simbol": "STRK", "arah": "SELL", "level": "TP", "level_harga": 0.04568625, "harga_kini": 0.04584, "entry": 0.04723, "pelajaran": "STRK SELL menyentuh TP — vonis pasar datang, catat hasil"}
