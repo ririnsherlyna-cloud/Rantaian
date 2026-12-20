@@ -11762,3 +11762,4 @@
 {"waktu": "2026-12-20T22:33:13.821707+00:00", "simbol": "XPL", "arah": "SELL", "level": "STOP", "level_harga": 0.0841827, "harga_kini": 0.0244, "entry": 0.07297, "pelajaran": "XPL SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-20T22:52:49.945071+00:00", "simbol": "SUI", "arah": "SELL", "level": "TP", "level_harga": 0.5592901, "harga_kini": 0.5783, "entry": 0.5776, "pelajaran": "SUI SELL menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-20T22:52:49.945118+00:00", "simbol": "SUI", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.5504253, "harga_kini": 0.5783, "entry": 0.5776, "pelajaran": "SUI SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-20T23:02:42.421986+00:00", "simbol": "U", "arah": "BUY", "level": "TP", "level_harga": 1.0007001, "harga_kini": 1.00075, "entry": 1.0005, "pelajaran": "U BUY menyentuh TP — vonis pasar datang, catat hasil"}
