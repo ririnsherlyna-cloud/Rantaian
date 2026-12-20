@@ -11360,3 +11360,4 @@
 {"waktu": "2026-12-20T03:06:21.599587+00:00", "simbol": "SPCXB", "arah": "SELL", "level": "STOP", "level_harga": 162.538, "harga_kini": 156.26, "entry": 148.25, "pelajaran": "SPCXB SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-20T03:31:12.659088+00:00", "simbol": "ARK", "arah": "SELL", "level": "STOP", "level_harga": 0.198287, "harga_kini": 0.1292, "entry": 0.1587, "pelajaran": "ARK SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-20T03:31:12.659128+00:00", "simbol": "NEAR", "arah": "SELL", "level": "STOP", "level_harga": 5.33607, "harga_kini": 2.376, "entry": 4.51, "pelajaran": "NEAR SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-20T03:36:05.352550+00:00", "simbol": "MAGIC", "arah": "SELL", "level": "POWER MAX AMBISIUS", "level_harga": 0.07943805, "harga_kini": 0.0796, "entry": 0.0822, "pelajaran": "MAGIC SELL menyentuh POWER MAX AMBISIUS — vonis pasar datang, catat hasil"}
