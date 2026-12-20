@@ -11324,3 +11324,4 @@
 {"waktu": "2026-12-19T23:52:39.043479+00:00", "simbol": "ICP", "arah": "SELL", "level": "STOP", "level_harga": 2.94173, "harga_kini": 1.562, "entry": 2.632, "pelajaran": "ICP SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-19T23:52:39.043489+00:00", "simbol": "FET", "arah": "SELL", "level": "STOP", "level_harga": 0.20101, "harga_kini": 0.0902, "entry": 0.175, "pelajaran": "FET SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-19T23:52:39.043498+00:00", "simbol": "ADA", "arah": "SELL", "level": "STOP", "level_harga": 0.227953, "harga_kini": 0.1337, "entry": 0.2067, "pelajaran": "ADA SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-20T00:12:33.063092+00:00", "simbol": "U", "arah": "BUY", "level": "TP", "level_harga": 1.0007001, "harga_kini": 1.00072, "entry": 1.0005, "pelajaran": "U BUY menyentuh TP — vonis pasar datang, catat hasil"}
