@@ -11900,3 +11900,4 @@
 {"waktu": "2026-12-21T12:09:40.006605+00:00", "simbol": "RARE", "arah": "SELL", "level": "TP", "level_harga": 0.00826611, "harga_kini": 0.00912, "entry": 0.00915, "pelajaran": "RARE SELL menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-21T12:09:40.006649+00:00", "simbol": "RARE", "arah": "SELL", "level": "STOP", "level_harga": 0.01056185, "harga_kini": 0.00912, "entry": 0.00915, "pelajaran": "RARE SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-21T12:09:40.006662+00:00", "simbol": "RARE", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.007866857, "harga_kini": 0.00912, "entry": 0.00915, "pelajaran": "RARE SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-21T12:29:40.512363+00:00", "simbol": "RLUSD", "arah": "BUY", "level": "STOP", "level_harga": 1.0008, "harga_kini": 1.0008, "entry": 1.0017, "pelajaran": "RLUSD BUY menyentuh STOP — vonis pasar datang, catat hasil"}
