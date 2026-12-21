@@ -11941,3 +11941,4 @@
 {"waktu": "2026-12-21T15:48:43.667015+00:00", "simbol": "SIREN", "arah": "SELL", "level": "STOP", "level_harga": 0.0342741, "harga_kini": 0.01071, "entry": 0.02274, "pelajaran": "SIREN SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-21T15:48:43.667021+00:00", "simbol": "ZEREBRO", "arah": "SELL", "level": "STOP", "level_harga": 0.0451429, "harga_kini": 0.022785, "entry": 0.02987, "pelajaran": "ZEREBRO SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-21T15:53:36.333815+00:00", "simbol": "MAGIC", "arah": "SELL", "level": "TP", "level_harga": 0.07797491999999999, "harga_kini": 0.078, "entry": 0.0822, "pelajaran": "MAGIC SELL menyentuh TP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-21T15:58:30.947566+00:00", "simbol": "LUNA", "arah": "BUY", "level": "STOP", "level_harga": 0.02689303, "harga_kini": 0.02682, "entry": 0.03186, "pelajaran": "LUNA BUY menyentuh STOP — vonis pasar datang, catat hasil"}
