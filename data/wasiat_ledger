@@ -1,4 +1,3 @@
-1795987769 2026-11-30 04:29:29+07 primer=4m wadah2=2m detak=3m sandbox=4037m(stamp=?,jembatan=4037m) mode=asleep | tidur 12887mnt (sudah dikabar)
 1796007469 2026-11-30 09:57:49+07 primer=2m wadah2=46m detak=1m sandbox=4365m(stamp=?,jembatan=4365m) mode=asleep | wadah2: stall 46mnt -> bangunkan (HTTP 204); tidur 13216mnt (sudah dikabar)
 1796007559 2026-11-30 09:59:19+07 primer=3m wadah2=1m detak=3m sandbox=4367m(stamp=?,jembatan=4367m) mode=asleep | tidur 13217mnt (sudah dikabar)
 1796045840 2026-11-30 20:37:20+07 primer=1m wadah2=119m detak=2m sandbox=5005m(stamp=?,jembatan=5005m) mode=asleep | wadah2: stall 119mnt -> bangunkan (HTTP 204); tidur 13855mnt (sudah dikabar)
@@ -98,3 +97,4 @@
 1797816933 2026-12-21 08:35:33+07 primer=4m wadah2=2m detak=4m sandbox=447m(stamp=?,jembatan=447m) mode=asleep | tidur 193mnt (sudah dikabar)
 1797839697 2026-12-21 14:54:57+07 primer=5m wadah2=88m detak=0m sandbox=826m(stamp=?,jembatan=826m) mode=asleep | wadah2: stall 88mnt -> bangunkan (HTTP 204); tidur 573mnt (sudah dikabar)
 1797839788 2026-12-21 14:56:28+07 primer=1m wadah2=2m detak=2m sandbox=828m(stamp=?,jembatan=828m) mode=asleep | tidur 574mnt (sudah dikabar)
+1797875673 2026-12-22 00:54:33+07 primer=1m wadah2=117m detak=2m sandbox=3m(stamp=?,jembatan=3m) mode=awake | wadah2: stall 117mnt -> bangunkan (HTTP 204); sandbox bangun (tidur 1172mnt) -> dijurnal
