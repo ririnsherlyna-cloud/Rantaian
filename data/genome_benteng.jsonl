@@ -12046,3 +12046,4 @@
 {"waktu": "2026-12-21T16:08:17.089410+00:00", "simbol": "ONE", "arah": "SELL", "level": "STOP", "level_harga": 0.00154397, "harga_kini": 0.000835, "entry": 0.001302, "pelajaran": "ONE SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-21T16:08:17.089418+00:00", "simbol": "XAUUSDT", "arah": "BUY", "level": "STOP", "level_harga": 4037.1052687501, "harga_kini": 3628.189941, "entry": 4057.800049, "pelajaran": "XAUUSDT BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-21T16:28:31.600348+00:00", "simbol": "LUNA", "arah": "BUY", "level": "STOP", "level_harga": 0.02689303, "harga_kini": 0.02689, "entry": 0.03186, "pelajaran": "LUNA BUY menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-21T16:33:35.888873+00:00", "simbol": "INIT", "arah": "BUY", "level": "STOP", "level_harga": 0.2631239, "harga_kini": 0.2478, "entry": 0.33596, "pelajaran": "INIT BUY menyentuh STOP — vonis pasar datang, catat hasil"}
