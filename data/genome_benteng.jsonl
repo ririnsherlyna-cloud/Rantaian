@@ -11917,3 +11917,4 @@
 {"waktu": "2026-12-21T13:24:54.102581+00:00", "simbol": "RLUSD", "arah": "BUY", "level": "STOP", "level_harga": 1.0008, "harga_kini": 1.0008, "entry": 1.0017, "pelajaran": "RLUSD BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-21T13:29:46.617397+00:00", "simbol": "TRX", "arah": "BUY", "level": "STOP", "level_harga": 0.2786589, "harga_kini": 0.2786, "entry": 0.2802, "pelajaran": "TRX BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-21T13:34:41.714435+00:00", "simbol": "MAGIC", "arah": "SELL", "level": "TP", "level_harga": 0.07797491999999999, "harga_kini": 0.0783, "entry": 0.0822, "pelajaran": "MAGIC SELL menyentuh TP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-21T13:54:30.608790+00:00", "simbol": "RLUSD", "arah": "BUY", "level": "STOP", "level_harga": 1.0008, "harga_kini": 1.0008, "entry": 1.0017, "pelajaran": "RLUSD BUY menyentuh STOP — vonis pasar datang, catat hasil"}
