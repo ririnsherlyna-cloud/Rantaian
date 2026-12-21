@@ -12222,3 +12222,4 @@
 {"waktu": "2026-12-21T23:12:20.707080+00:00", "simbol": "PHA", "arah": "SELL", "level": "STOP", "level_harga": 0.06487, "harga_kini": 0.0269, "entry": 0.0502, "pelajaran": "PHA SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-21T23:12:20.707088+00:00", "simbol": "WLD", "arah": "SELL", "level": "STOP", "level_harga": 0.538153, "harga_kini": 0.2369, "entry": 0.4449, "pelajaran": "WLD SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-21T23:12:20.707094+00:00", "simbol": "DOT", "arah": "SELL", "level": "STOP", "level_harga": 1.15446, "harga_kini": 0.551, "entry": 1.012, "pelajaran": "DOT SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-21T23:17:16.202544+00:00", "simbol": "BTC", "arah": "SELL", "level": "TP", "level_harga": 45087.72, "harga_kini": 45095.13, "entry": 46139.71, "pelajaran": "BTC SELL menyentuh TP — vonis pasar datang, catat hasil"}
