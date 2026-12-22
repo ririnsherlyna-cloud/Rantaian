@@ -12666,3 +12666,4 @@
 {"waktu": "2026-12-22T22:29:38.182671+00:00", "simbol": "FIL", "arah": "SELL", "level": "STOP", "level_harga": 1.08525, "harga_kini": 0.4661, "entry": 0.9139, "pelajaran": "FIL SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-22T22:49:32.425885+00:00", "simbol": "ARB", "arah": "SELL", "level": "STOP", "level_harga": 0.195427, "harga_kini": 0.1099, "entry": 0.1688, "pelajaran": "ARB SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-22T22:49:32.425925+00:00", "simbol": "UNI", "arah": "SELL", "level": "STOP", "level_harga": 8.12697, "harga_kini": 4.47, "entry": 7.156, "pelajaran": "UNI SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-22T22:54:27.039562+00:00", "simbol": "PUMP", "arah": "BUY", "level": "TP", "level_harga": 0.0026545, "harga_kini": 0.002681, "entry": 0.00262, "pelajaran": "PUMP BUY menyentuh TP — vonis pasar datang, catat hasil"}
