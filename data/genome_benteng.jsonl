@@ -12241,3 +12241,4 @@
 {"waktu": "2026-12-22T01:46:34.100991+00:00", "simbol": "ADA", "arah": "SELL", "level": "TP", "level_harga": 0.1205219, "harga_kini": 0.1252, "entry": 0.1254, "pelajaran": "ADA SELL menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-22T01:46:34.101034+00:00", "simbol": "ADA", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.1181778, "harga_kini": 0.1252, "entry": 0.1254, "pelajaran": "ADA SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-22T01:51:38.833595+00:00", "simbol": "NIGHT", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.0393603, "harga_kini": 0.03949, "entry": 0.03979, "pelajaran": "NIGHT SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-22T02:06:38.325233+00:00", "simbol": "U", "arah": "BUY", "level": "TP", "level_harga": 1.0007001, "harga_kini": 1.00071, "entry": 1.0005, "pelajaran": "U BUY menyentuh TP — vonis pasar datang, catat hasil"}
