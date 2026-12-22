@@ -12261,3 +12261,4 @@
 {"waktu": "2026-12-22T03:05:43.952287+00:00", "simbol": "QNT", "arah": "BUY", "level": "STOP", "level_harga": 168.571, "harga_kini": 117.25, "entry": 204.01, "pelajaran": "QNT BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-22T03:05:43.952306+00:00", "simbol": "PUMP", "arah": "SELL", "level": "STOP", "level_harga": 0.00512079, "harga_kini": 0.002639, "entry": 0.004287, "pelajaran": "PUMP SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-22T03:05:43.952319+00:00", "simbol": "LTC", "arah": "SELL", "level": "STOP", "level_harga": 61.76, "harga_kini": 42.01, "entry": 56.81, "pelajaran": "LTC SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-22T03:15:27.646601+00:00", "simbol": "MAGIC", "arah": "SELL", "level": "TP", "level_harga": 0.07797491999999999, "harga_kini": 0.0783, "entry": 0.0822, "pelajaran": "MAGIC SELL menyentuh TP — vonis pasar datang, catat hasil"}
