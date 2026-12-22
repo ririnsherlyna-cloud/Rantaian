@@ -12285,3 +12285,4 @@
 {"waktu": "2026-12-22T04:34:52.841250+00:00", "simbol": "PUMP", "arah": "SELL", "level": "STOP", "level_harga": 0.00512079, "harga_kini": 0.002617, "entry": 0.004287, "pelajaran": "PUMP SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-22T04:34:52.841292+00:00", "simbol": "LINK", "arah": "SELL", "level": "STOP", "level_harga": 12.5581, "harga_kini": 7.676, "entry": 11.406, "pelajaran": "LINK SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-22T04:34:52.841308+00:00", "simbol": "AVAX", "arah": "SELL", "level": "STOP", "level_harga": 9.94177, "harga_kini": 5.729, "entry": 8.978, "pelajaran": "AVAX SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-22T04:39:47.670810+00:00", "simbol": "BMT", "arah": "BUY", "level": "TP", "level_harga": 0.01700256, "harga_kini": 0.01747, "entry": 0.01573, "pelajaran": "BMT BUY menyentuh TP — vonis pasar datang, catat hasil"}
