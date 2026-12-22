@@ -12382,3 +12382,4 @@
 {"waktu": "2026-12-22T12:45:34.824656+00:00", "simbol": "DOGE", "arah": "SELL", "level": "TP", "level_harga": 0.04602682, "harga_kini": 0.04747, "entry": 0.04712, "pelajaran": "DOGE SELL menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-22T12:45:34.824662+00:00", "simbol": "DOGE", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.0454929, "harga_kini": 0.04747, "entry": 0.04712, "pelajaran": "DOGE SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-22T12:45:34.824669+00:00", "simbol": "NEAR", "arah": "SELL", "level": "STOP", "level_harga": 5.33607, "harga_kini": 2.112, "entry": 4.51, "pelajaran": "NEAR SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-22T12:50:30.698148+00:00", "simbol": "PUMP", "arah": "BUY", "level": "STOP", "level_harga": 0.00256829, "harga_kini": 0.002566, "entry": 0.00262, "pelajaran": "PUMP BUY menyentuh STOP — vonis pasar datang, catat hasil"}
