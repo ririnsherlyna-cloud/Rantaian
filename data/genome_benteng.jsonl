@@ -12310,3 +12310,4 @@
 {"waktu": "2026-12-22T05:33:57.606922+00:00", "simbol": "STRK", "arah": "SELL", "level": "STOP", "level_harga": 0.0636113, "harga_kini": 0.04932, "entry": 0.04723, "pelajaran": "STRK SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-22T05:33:57.606929+00:00", "simbol": "ASTER", "arah": "BUY", "level": "STOP", "level_harga": 0.665516, "harga_kini": 0.3917, "entry": 0.7131, "pelajaran": "ASTER BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-22T05:33:57.606936+00:00", "simbol": "INJ", "arah": "BUY", "level": "STOP", "level_harga": 6.54909, "harga_kini": 4.929, "entry": 8.058, "pelajaran": "INJ BUY menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-22T05:53:29.953625+00:00", "simbol": "LINK", "arah": "BUY", "level": "STOP", "level_harga": 7.552322, "harga_kini": 7.529, "entry": 7.723, "pelajaran": "LINK BUY menyentuh STOP — vonis pasar datang, catat hasil"}
