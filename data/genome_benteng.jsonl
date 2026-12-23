@@ -12726,3 +12726,4 @@
 {"waktu": "2026-12-23T09:00:15.472871+00:00", "simbol": "HOME", "arah": "SELL", "level": "STOP", "level_harga": 0.008147988, "harga_kini": 0.00723, "entry": 0.00717, "pelajaran": "HOME SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-23T09:00:15.472879+00:00", "simbol": "HOME", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.003524013, "harga_kini": 0.00723, "entry": 0.00717, "pelajaran": "HOME SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-23T09:00:15.472887+00:00", "simbol": "ENA", "arah": "BUY", "level": "STOP", "level_harga": 0.171856, "harga_kini": 0.1199, "entry": 0.2072, "pelajaran": "ENA BUY menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-23T09:20:03.359070+00:00", "simbol": "UNI", "arah": "SELL", "level": "STOP", "level_harga": 8.12697, "harga_kini": 4.243, "entry": 7.156, "pelajaran": "UNI SELL menyentuh STOP — vonis pasar datang, catat hasil"}
