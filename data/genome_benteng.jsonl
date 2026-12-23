@@ -12788,3 +12788,4 @@
 {"waktu": "2026-12-23T13:43:42.548905+00:00", "simbol": "ENA", "arah": "BUY", "level": "STOP", "level_harga": 0.171856, "harga_kini": 0.1201, "entry": 0.2072, "pelajaran": "ENA BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-23T14:43:25.080693+00:00", "simbol": "HOME", "arah": "SELL", "level": "STOP", "level_harga": 0.008147988, "harga_kini": 0.00805, "entry": 0.00717, "pelajaran": "HOME SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-23T14:53:32.706670+00:00", "simbol": "SPCXB", "arah": "BUY", "level": "TP", "level_harga": 156.9019, "harga_kini": 157.79, "entry": 153.09, "pelajaran": "SPCXB BUY menyentuh TP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-23T14:58:31.070339+00:00", "simbol": "HOME", "arah": "SELL", "level": "STOP", "level_harga": 0.008147988, "harga_kini": 0.00812, "entry": 0.00717, "pelajaran": "HOME SELL menyentuh STOP — vonis pasar datang, catat hasil"}
