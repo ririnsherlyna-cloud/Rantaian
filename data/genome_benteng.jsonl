@@ -12826,3 +12826,5 @@
 {"waktu": "2026-12-23T20:08:40.400344+00:00", "simbol": "SUI", "arah": "SELL", "level": "STOP", "level_harga": 1.02541, "harga_kini": 0.5717, "entry": 0.9184, "pelajaran": "SUI SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-23T20:08:40.400377+00:00", "simbol": "UNI", "arah": "SELL", "level": "STOP", "level_harga": 8.12697, "harga_kini": 4.371, "entry": 7.156, "pelajaran": "UNI SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-23T20:33:56.372205+00:00", "simbol": "APT", "arah": "SELL", "level": "STOP", "level_harga": 0.815946, "harga_kini": 0.3458, "entry": 0.6982, "pelajaran": "APT SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-23T20:58:47.469650+00:00", "simbol": "CRV", "arah": "SELL", "level": "STOP", "level_harga": 0.39228, "harga_kini": 0.1318, "entry": 0.3426, "pelajaran": "CRV SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-23T20:58:47.469699+00:00", "simbol": "CRCLB", "arah": "SELL", "level": "STOP", "level_harga": 89.9436, "harga_kini": 46.9, "entry": 80.41, "pelajaran": "CRCLB SELL menyentuh STOP — vonis pasar datang, catat hasil"}
