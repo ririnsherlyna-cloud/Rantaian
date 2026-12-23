@@ -12735,3 +12735,4 @@
 {"waktu": "2026-12-23T09:49:41.026739+00:00", "simbol": "LINK", "arah": "SELL", "level": "STOP", "level_harga": 12.5581, "harga_kini": 7.745, "entry": 11.406, "pelajaran": "LINK SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-23T09:49:41.026746+00:00", "simbol": "MUBARAK", "arah": "SELL", "level": "STOP", "level_harga": 0.0603354, "harga_kini": 0.02709, "entry": 0.05132, "pelajaran": "MUBARAK SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-23T09:49:41.026752+00:00", "simbol": "XPL", "arah": "SELL", "level": "STOP", "level_harga": 0.0841827, "harga_kini": 0.02393, "entry": 0.07297, "pelajaran": "XPL SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-23T10:04:44.633698+00:00", "simbol": "SKY", "arah": "BUY", "level": "TP", "level_harga": 0.04416542, "harga_kini": 0.04418, "entry": 0.04326, "pelajaran": "SKY BUY menyentuh TP — vonis pasar datang, catat hasil"}
