@@ -12844,3 +12844,5 @@
 {"waktu": "2026-12-23T22:43:29.071719+00:00", "simbol": "NIGHT", "arah": "SELL", "level": "STOP", "level_harga": 0.0456799, "harga_kini": 0.03657, "entry": 0.03979, "pelajaran": "NIGHT SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-23T22:43:29.071726+00:00", "simbol": "DOGE", "arah": "SELL", "level": "STOP", "level_harga": 0.0841651, "harga_kini": 0.04964, "entry": 0.07777, "pelajaran": "DOGE SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-23T22:58:03.646439+00:00", "simbol": "TQQQB", "arah": "BUY", "level": "TP", "level_harga": 54.138, "harga_kini": 54.14, "entry": 52.5, "pelajaran": "TQQQB BUY menyentuh TP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-23T23:07:51.633945+00:00", "simbol": "ANTB", "arah": "BUY", "level": "TP", "level_harga": 154.709, "harga_kini": 154.98, "entry": 147.75, "pelajaran": "ANTB BUY menyentuh TP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-23T23:07:51.633983+00:00", "simbol": "ZEC", "arah": "BUY", "level": "STOP", "level_harga": 1025.11, "harga_kini": 712.2, "entry": 1233.26, "pelajaran": "ZEC BUY menyentuh STOP — vonis pasar datang, catat hasil"}
