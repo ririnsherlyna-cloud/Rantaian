@@ -12786,3 +12786,4 @@
 {"waktu": "2026-12-23T13:43:42.548878+00:00", "simbol": "BTC", "arah": "SELL", "level": "TP", "level_harga": 39690.79, "harga_kini": 46984.08, "entry": 47032.57, "pelajaran": "BTC SELL menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-23T13:43:42.548896+00:00", "simbol": "BTC", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 36592.92, "harga_kini": 46984.08, "entry": 47032.57, "pelajaran": "BTC SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-23T13:43:42.548905+00:00", "simbol": "ENA", "arah": "BUY", "level": "STOP", "level_harga": 0.171856, "harga_kini": 0.1201, "entry": 0.2072, "pelajaran": "ENA BUY menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-23T14:43:25.080693+00:00", "simbol": "HOME", "arah": "SELL", "level": "STOP", "level_harga": 0.008147988, "harga_kini": 0.00805, "entry": 0.00717, "pelajaran": "HOME SELL menyentuh STOP — vonis pasar datang, catat hasil"}
