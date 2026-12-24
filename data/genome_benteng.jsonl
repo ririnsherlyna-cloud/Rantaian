@@ -12913,3 +12913,4 @@
 {"waktu": "2026-12-24T04:08:43.404775+00:00", "simbol": "SOXLB", "arah": "SELL", "level": "STOP", "level_harga": 114.687, "harga_kini": 39.46, "entry": 92.88, "pelajaran": "SOXLB SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-24T04:38:46.787995+00:00", "simbol": "NVDAB", "arah": "BUY", "level": "TP", "level_harga": 138.7165, "harga_kini": 140.28, "entry": 136.09, "pelajaran": "NVDAB BUY menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-24T04:38:46.788036+00:00", "simbol": "NVDAB", "arah": "BUY", "level": "JUAL AMBISIUS", "level_harga": 140.0552, "harga_kini": 140.28, "entry": 136.09, "pelajaran": "NVDAB BUY menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-24T04:48:48.636981+00:00", "simbol": "U", "arah": "BUY", "level": "JUAL AMBISIUS", "level_harga": 1.0009, "harga_kini": 1.00093, "entry": 1.0005, "pelajaran": "U BUY menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
