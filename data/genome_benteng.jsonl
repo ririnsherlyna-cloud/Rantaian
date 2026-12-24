@@ -12961,3 +12961,4 @@
 {"waktu": "2026-12-24T10:42:17.473649+00:00", "simbol": "RLUSD", "arah": "BUY", "level": "STOP", "level_harga": 1.0008, "harga_kini": 1.0008, "entry": 1.0017, "pelajaran": "RLUSD BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-24T10:42:17.473653+00:00", "simbol": "ENA", "arah": "BUY", "level": "STOP", "level_harga": 0.171856, "harga_kini": 0.1316, "entry": 0.2072, "pelajaran": "ENA BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-24T10:42:17.473658+00:00", "simbol": "UNI", "arah": "SELL", "level": "STOP", "level_harga": 8.12697, "harga_kini": 4.537, "entry": 7.156, "pelajaran": "UNI SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-24T10:47:21.644441+00:00", "simbol": "TQQQB", "arah": "BUY", "level": "TP", "level_harga": 54.138, "harga_kini": 54.17, "entry": 52.5, "pelajaran": "TQQQB BUY menyentuh TP — vonis pasar datang, catat hasil"}
