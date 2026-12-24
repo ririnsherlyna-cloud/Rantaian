@@ -13231,3 +13231,4 @@
 {"waktu": "2026-12-24T21:29:19.246558+00:00", "simbol": "XAUT", "arah": "SELL", "level": "STOP", "level_harga": 4095.96, "harga_kini": 3620.59, "entry": 4007.41, "pelajaran": "XAUT SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-24T22:09:10.847228+00:00", "simbol": "TAO", "arah": "SELL", "level": "STOP", "level_harga": 280.946, "harga_kini": 167.9, "entry": 251.4, "pelajaran": "TAO SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-24T22:19:12.615781+00:00", "simbol": "INJ", "arah": "BUY", "level": "TP", "level_harga": 5.163081, "harga_kini": 5.174, "entry": 5.047, "pelajaran": "INJ BUY menyentuh TP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-24T22:33:54.620178+00:00", "simbol": "AAVE", "arah": "SELL", "level": "STOP", "level_harga": 152.307, "harga_kini": 94.6, "entry": 135.85, "pelajaran": "AAVE SELL menyentuh STOP — vonis pasar datang, catat hasil"}
