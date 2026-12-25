@@ -13289,3 +13289,4 @@
 {"waktu": "2026-12-25T04:03:04.448178+00:00", "simbol": "ONDO", "arah": "SELL", "level": "STOP", "level_harga": 0.470029, "harga_kini": 0.1635, "entry": 0.4159, "pelajaran": "ONDO SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-25T04:18:15.859767+00:00", "simbol": "BMT", "arah": "BUY", "level": "JUAL AMBISIUS", "level_harga": 0.01692006, "harga_kini": 0.01701, "entry": 0.01581, "pelajaran": "BMT BUY menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-25T04:57:45.635828+00:00", "simbol": "DASH", "arah": "BUY", "level": "STOP", "level_harga": 47.2381, "harga_kini": 30.34, "entry": 53.47, "pelajaran": "DASH BUY menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-25T05:02:39.950299+00:00", "simbol": "NIGHT", "arah": "SELL", "level": "TP", "level_harga": 0.0383066288, "harga_kini": 0.03833, "entry": 0.03979, "pelajaran": "NIGHT SELL menyentuh TP — vonis pasar datang, catat hasil"}
