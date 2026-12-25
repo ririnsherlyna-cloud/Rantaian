@@ -13329,3 +13329,5 @@
 {"waktu": "2026-12-25T09:45:58.772991+00:00", "simbol": "INJ", "arah": "BUY", "level": "STOP", "level_harga": 6.54909, "harga_kini": 5.231, "entry": 8.058, "pelajaran": "INJ BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-25T09:45:58.773037+00:00", "simbol": "TAO", "arah": "SELL", "level": "STOP", "level_harga": 280.946, "harga_kini": 171.9, "entry": 251.4, "pelajaran": "TAO SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-25T09:45:58.773055+00:00", "simbol": "ADA", "arah": "SELL", "level": "STOP", "level_harga": 0.227953, "harga_kini": 0.1337, "entry": 0.2067, "pelajaran": "ADA SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-25T10:15:44.140782+00:00", "simbol": "SUI", "arah": "SELL", "level": "STOP", "level_harga": 1.02541, "harga_kini": 0.5981, "entry": 0.9184, "pelajaran": "SUI SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-25T10:15:44.140822+00:00", "simbol": "UNI", "arah": "SELL", "level": "STOP", "level_harga": 8.12697, "harga_kini": 4.541, "entry": 7.156, "pelajaran": "UNI SELL menyentuh STOP — vonis pasar datang, catat hasil"}
