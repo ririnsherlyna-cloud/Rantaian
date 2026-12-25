@@ -13356,3 +13356,4 @@
 {"waktu": "2026-12-25T12:53:19.666843+00:00", "simbol": "MAGIC", "arah": "SELL", "level": "TP", "level_harga": 0.07797491999999999, "harga_kini": 0.0783, "entry": 0.0822, "pelajaran": "MAGIC SELL menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-25T12:53:19.666884+00:00", "simbol": "UNI", "arah": "SELL", "level": "STOP", "level_harga": 8.12697, "harga_kini": 4.545, "entry": 7.156, "pelajaran": "UNI SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-25T12:53:19.666902+00:00", "simbol": "SOXLB", "arah": "SELL", "level": "STOP", "level_harga": 114.687, "harga_kini": 38.49, "entry": 92.88, "pelajaran": "SOXLB SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-25T13:08:12.621825+00:00", "simbol": "MAGIC", "arah": "SELL", "level": "TP", "level_harga": 0.07797491999999999, "harga_kini": 0.078, "entry": 0.0822, "pelajaran": "MAGIC SELL menyentuh TP — vonis pasar datang, catat hasil"}
