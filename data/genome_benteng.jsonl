@@ -13306,3 +13306,4 @@
 {"waktu": "2026-12-25T06:42:21.802513+00:00", "simbol": "SUI", "arah": "SELL", "level": "STOP", "level_harga": 1.02541, "harga_kini": 0.589, "entry": 0.9184, "pelajaran": "SUI SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-25T06:42:21.802523+00:00", "simbol": "UNI", "arah": "SELL", "level": "STOP", "level_harga": 8.12697, "harga_kini": 4.496, "entry": 7.156, "pelajaran": "UNI SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-25T07:02:18.134035+00:00", "simbol": "STRK", "arah": "SELL", "level": "STOP", "level_harga": 0.0636113, "harga_kini": 0.06357, "entry": 0.04723, "pelajaran": "STRK SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-25T07:17:15.978222+00:00", "simbol": "NIGHT", "arah": "SELL", "level": "POWER MAX AMBISIUS", "level_harga": 0.03914545, "harga_kini": 0.03918, "entry": 0.03979, "pelajaran": "NIGHT SELL menyentuh POWER MAX AMBISIUS — vonis pasar datang, catat hasil"}
