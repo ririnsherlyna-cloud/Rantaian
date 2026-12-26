@@ -13525,3 +13525,4 @@
 {"waktu": "2026-12-26T03:10:14.230802+00:00", "simbol": "ZRO", "arah": "SELL", "level": "STOP", "level_harga": 2.01443, "harga_kini": 0.632, "entry": 1.63, "pelajaran": "ZRO SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-26T03:10:14.230840+00:00", "simbol": "BAT", "arah": "SELL", "level": "STOP", "level_harga": 0.202726, "harga_kini": 0.0708, "entry": 0.1523, "pelajaran": "BAT SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-26T03:10:14.230852+00:00", "simbol": "ETH", "arah": "SELL", "level": "STOP", "level_harga": 2499.21, "harga_kini": 1571.54, "entry": 2324.55, "pelajaran": "ETH SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-26T03:29:47.721135+00:00", "simbol": "MAGIC", "arah": "SELL", "level": "POWER MAX AMBISIUS", "level_harga": 0.07943805, "harga_kini": 0.0795, "entry": 0.0822, "pelajaran": "MAGIC SELL menyentuh POWER MAX AMBISIUS — vonis pasar datang, catat hasil"}
