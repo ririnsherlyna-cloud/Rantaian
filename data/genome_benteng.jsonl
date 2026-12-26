@@ -13549,3 +13549,4 @@
 {"waktu": "2026-12-26T05:47:09.111293+00:00", "simbol": "TAO", "arah": "SELL", "level": "STOP", "level_harga": 280.946, "harga_kini": 172.8, "entry": 251.4, "pelajaran": "TAO SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-26T06:16:41.399441+00:00", "simbol": "PUMP", "arah": "SELL", "level": "STOP", "level_harga": 0.00512079, "harga_kini": 0.003111, "entry": 0.004287, "pelajaran": "PUMP SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-26T06:16:41.399480+00:00", "simbol": "G", "arah": "SELL", "level": "STOP", "level_harga": 0.00411, "harga_kini": 0.00265, "entry": 0.00366, "pelajaran": "G SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-26T06:36:31.699956+00:00", "simbol": "ORCA", "arah": "SELL", "level": "STOP", "level_harga": 1.96031, "harga_kini": 1.104, "entry": 1.679, "pelajaran": "ORCA SELL menyentuh STOP — vonis pasar datang, catat hasil"}
