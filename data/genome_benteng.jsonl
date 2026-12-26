@@ -13520,3 +13520,4 @@
 {"waktu": "2026-12-26T02:15:55.562711+00:00", "simbol": "INJ", "arah": "BUY", "level": "STOP", "level_harga": 6.54909, "harga_kini": 5.263, "entry": 8.058, "pelajaran": "INJ BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-26T02:15:55.562751+00:00", "simbol": "TAO", "arah": "SELL", "level": "STOP", "level_harga": 280.946, "harga_kini": 176.1, "entry": 251.4, "pelajaran": "TAO SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-26T02:15:55.562766+00:00", "simbol": "XPL", "arah": "SELL", "level": "STOP", "level_harga": 0.0841827, "harga_kini": 0.02553, "entry": 0.07297, "pelajaran": "XPL SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-26T02:40:37.910884+00:00", "simbol": "PUMP", "arah": "SELL", "level": "STOP", "level_harga": 0.00512079, "harga_kini": 0.003169, "entry": 0.004287, "pelajaran": "PUMP SELL menyentuh STOP — vonis pasar datang, catat hasil"}
