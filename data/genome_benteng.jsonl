@@ -13831,3 +13831,4 @@
 {"waktu": "2026-12-26T21:11:55.829552+00:00", "simbol": "TAO", "arah": "BUY", "level": "TP", "level_harga": 184.329, "harga_kini": 187.2, "entry": 178.7, "pelajaran": "TAO BUY menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-26T21:11:55.829597+00:00", "simbol": "NVDAB", "arah": "SELL", "level": "STOP", "level_harga": 227.503, "harga_kini": 140.98, "entry": 216.91, "pelajaran": "NVDAB SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-26T21:21:56.311626+00:00", "simbol": "ARB", "arah": "BUY", "level": "STOP", "level_harga": 0.104679, "harga_kini": 0.1046, "entry": 0.1068, "pelajaran": "ARB BUY menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-26T21:31:39.638116+00:00", "simbol": "ARB", "arah": "BUY", "level": "STOP", "level_harga": 0.104679, "harga_kini": 0.1044, "entry": 0.1068, "pelajaran": "ARB BUY menyentuh STOP — vonis pasar datang, catat hasil"}
