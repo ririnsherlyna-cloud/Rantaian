@@ -14003,3 +14003,5 @@
 {"waktu": "2026-12-27T13:23:53.522724+00:00", "simbol": "ARB", "arah": "BUY", "level": "STOP", "level_harga": 0.104679, "harga_kini": 0.1046, "entry": 0.1068, "pelajaran": "ARB BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-27T13:33:38.214447+00:00", "simbol": "DOGE", "arah": "BUY", "level": "STOP", "level_harga": 0.04878742, "harga_kini": 0.04861, "entry": 0.04936, "pelajaran": "DOGE BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-27T13:33:38.214491+00:00", "simbol": "ALGO", "arah": "BUY", "level": "STOP", "level_harga": 0.1055073, "harga_kini": 0.105, "entry": 0.1093, "pelajaran": "ALGO BUY menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-27T13:48:15.325825+00:00", "simbol": "UNI", "arah": "BUY", "level": "TP", "level_harga": 4.570243, "harga_kini": 4.579, "entry": 4.464, "pelajaran": "UNI BUY menyentuh TP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-27T13:48:15.325867+00:00", "simbol": "CHIP", "arah": "BUY", "level": "STOP", "level_harga": 0.0393054, "harga_kini": 0.01987, "entry": 0.05108, "pelajaran": "CHIP BUY menyentuh STOP — vonis pasar datang, catat hasil"}
