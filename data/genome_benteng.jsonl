@@ -13855,3 +13855,5 @@
 {"waktu": "2026-12-27T00:29:24.624651+00:00", "simbol": "XRP", "arah": "SELL", "level": "STOP", "level_harga": 1.40684, "harga_kini": 0.8043, "entry": 1.3092, "pelajaran": "XRP SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-27T00:39:10.970793+00:00", "simbol": "ENA", "arah": "BUY", "level": "STOP", "level_harga": 0.171856, "harga_kini": 0.1293, "entry": 0.2072, "pelajaran": "ENA BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-27T00:39:10.970837+00:00", "simbol": "XPL", "arah": "SELL", "level": "STOP", "level_harga": 0.0841827, "harga_kini": 0.02402, "entry": 0.07297, "pelajaran": "XPL SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-27T00:48:59.107083+00:00", "simbol": "ETH", "arah": "SELL", "level": "STOP", "level_harga": 2499.21, "harga_kini": 1580.94, "entry": 2324.55, "pelajaran": "ETH SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-27T00:48:59.107122+00:00", "simbol": "UNI", "arah": "SELL", "level": "STOP", "level_harga": 8.12697, "harga_kini": 4.517, "entry": 7.156, "pelajaran": "UNI SELL menyentuh STOP — vonis pasar datang, catat hasil"}
