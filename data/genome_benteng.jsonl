@@ -14265,3 +14265,4 @@
 {"waktu": "2026-12-27T20:50:46.673375+00:00", "simbol": "SOL", "arah": "BUY", "level": "TP", "level_harga": 60.56901, "harga_kini": 60.62, "entry": 59.91, "pelajaran": "SOL BUY menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-27T20:50:46.673385+00:00", "simbol": "WLD", "arah": "SELL", "level": "STOP", "level_harga": 0.538153, "harga_kini": 0.2516, "entry": 0.4449, "pelajaran": "WLD SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-27T20:50:46.673392+00:00", "simbol": "TAO", "arah": "SELL", "level": "STOP", "level_harga": 280.946, "harga_kini": 185.0, "entry": 251.4, "pelajaran": "TAO SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-27T20:55:45.203151+00:00", "simbol": "ALGO", "arah": "BUY", "level": "STOP", "level_harga": 0.1055073, "harga_kini": 0.1055, "entry": 0.1093, "pelajaran": "ALGO BUY menyentuh STOP — vonis pasar datang, catat hasil"}
