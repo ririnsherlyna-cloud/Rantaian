@@ -14294,3 +14294,4 @@
 {"waktu": "2026-12-27T22:55:17.385807+00:00", "simbol": "SOXLB", "arah": "SELL", "level": "STOP", "level_harga": 114.687, "harga_kini": 39.19, "entry": 92.88, "pelajaran": "SOXLB SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-27T23:10:06.969521+00:00", "simbol": "XRP", "arah": "BUY", "level": "STOP", "level_harga": 0.7958533, "harga_kini": 0.7947, "entry": 0.803, "pelajaran": "XRP BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-27T23:15:05.521305+00:00", "simbol": "DOGE", "arah": "BUY", "level": "STOP", "level_harga": 0.04815665, "harga_kini": 0.04808, "entry": 0.04889, "pelajaran": "DOGE BUY menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-27T23:20:05.235852+00:00", "simbol": "BNB", "arah": "BUY", "level": "STOP", "level_harga": 709.419, "harga_kini": 464.0, "entry": 742.88, "pelajaran": "BNB BUY menyentuh STOP — vonis pasar datang, catat hasil"}
