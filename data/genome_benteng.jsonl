@@ -13952,3 +13952,5 @@
 {"waktu": "2026-12-27T08:03:50.820225+00:00", "simbol": "SOL", "arah": "SELL", "level": "STOP", "level_harga": 108.705, "harga_kini": 60.24, "entry": 100.95, "pelajaran": "SOL SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-27T08:03:50.820236+00:00", "simbol": "UNI", "arah": "SELL", "level": "STOP", "level_harga": 8.12697, "harga_kini": 4.598, "entry": 7.156, "pelajaran": "UNI SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-27T08:28:20.041360+00:00", "simbol": "AAVE", "arah": "BUY", "level": "TP", "level_harga": 95.60792, "harga_kini": 95.94, "entry": 94.22, "pelajaran": "AAVE BUY menyentuh TP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-27T08:33:26.743356+00:00", "simbol": "BCH", "arah": "BUY", "level": "STOP", "level_harga": 256.219, "harga_kini": 187.4, "entry": 281.2, "pelajaran": "BCH BUY menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-27T08:33:26.743396+00:00", "simbol": "DOGE", "arah": "SELL", "level": "STOP", "level_harga": 0.0841651, "harga_kini": 0.04896, "entry": 0.07777, "pelajaran": "DOGE SELL menyentuh STOP — vonis pasar datang, catat hasil"}
