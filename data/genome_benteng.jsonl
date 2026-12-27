@@ -14296,3 +14296,5 @@
 {"waktu": "2026-12-27T23:15:05.521305+00:00", "simbol": "DOGE", "arah": "BUY", "level": "STOP", "level_harga": 0.04815665, "harga_kini": 0.04808, "entry": 0.04889, "pelajaran": "DOGE BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-27T23:20:05.235852+00:00", "simbol": "BNB", "arah": "BUY", "level": "STOP", "level_harga": 709.419, "harga_kini": 464.0, "entry": 742.88, "pelajaran": "BNB BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-27T23:25:05.126173+00:00", "simbol": "DASH", "arah": "BUY", "level": "STOP", "level_harga": 29.50928, "harga_kini": 29.32, "entry": 30.17, "pelajaran": "DASH BUY menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-27T23:34:57.191472+00:00", "simbol": "RENDER", "arah": "BUY", "level": "STOP", "level_harga": 1.002403, "harga_kini": 1.001, "entry": 1.028, "pelajaran": "RENDER BUY menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-27T23:34:57.191507+00:00", "simbol": "SUI", "arah": "BUY", "level": "STOP", "level_harga": 0.5608334, "harga_kini": 0.5601, "entry": 0.5761, "pelajaran": "SUI BUY menyentuh STOP — vonis pasar datang, catat hasil"}
