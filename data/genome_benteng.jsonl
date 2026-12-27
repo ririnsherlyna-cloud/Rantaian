@@ -13989,3 +13989,4 @@
 {"waktu": "2026-12-27T11:40:29.955945+00:00", "simbol": "CRCLB", "arah": "SELL", "level": "STOP", "level_harga": 89.9436, "harga_kini": 48.22, "entry": 80.41, "pelajaran": "CRCLB SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-27T11:40:29.955983+00:00", "simbol": "PUMP", "arah": "SELL", "level": "STOP", "level_harga": 0.00512079, "harga_kini": 0.003135, "entry": 0.004287, "pelajaran": "PUMP SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-27T11:45:23.203632+00:00", "simbol": "MMT", "arah": "BUY", "level": "STOP", "level_harga": 0.143996, "harga_kini": 0.1439, "entry": 0.1482, "pelajaran": "MMT BUY menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-27T12:09:41.909476+00:00", "simbol": "AAVE", "arah": "SELL", "level": "STOP", "level_harga": 152.307, "harga_kini": 95.67, "entry": 135.85, "pelajaran": "AAVE SELL menyentuh STOP — vonis pasar datang, catat hasil"}
