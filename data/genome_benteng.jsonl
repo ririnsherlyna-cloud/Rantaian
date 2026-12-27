@@ -13873,3 +13873,4 @@
 {"waktu": "2026-12-27T02:12:40.076805+00:00", "simbol": "MMT", "arah": "BUY", "level": "STOP", "level_harga": 0.143996, "harga_kini": 0.1423, "entry": 0.1482, "pelajaran": "MMT BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-27T02:12:40.076849+00:00", "simbol": "ORCA", "arah": "SELL", "level": "STOP", "level_harga": 1.96031, "harga_kini": 1.022, "entry": 1.679, "pelajaran": "ORCA SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-27T02:12:40.076861+00:00", "simbol": "G", "arah": "SELL", "level": "STOP", "level_harga": 0.00411, "harga_kini": 0.00249, "entry": 0.00366, "pelajaran": "G SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-27T02:22:25.117661+00:00", "simbol": "DASH", "arah": "BUY", "level": "STOP", "level_harga": 29.5516, "harga_kini": 29.55, "entry": 29.98, "pelajaran": "DASH BUY menyentuh STOP — vonis pasar datang, catat hasil"}
