@@ -13954,3 +13954,5 @@
 {"waktu": "2026-12-27T08:28:20.041360+00:00", "simbol": "AAVE", "arah": "BUY", "level": "TP", "level_harga": 95.60792, "harga_kini": 95.94, "entry": 94.22, "pelajaran": "AAVE BUY menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-27T08:33:26.743356+00:00", "simbol": "BCH", "arah": "BUY", "level": "STOP", "level_harga": 256.219, "harga_kini": 187.4, "entry": 281.2, "pelajaran": "BCH BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-27T08:33:26.743396+00:00", "simbol": "DOGE", "arah": "SELL", "level": "STOP", "level_harga": 0.0841651, "harga_kini": 0.04896, "entry": 0.07777, "pelajaran": "DOGE SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-27T08:58:07.248643+00:00", "simbol": "ZEC", "arah": "BUY", "level": "STOP", "level_harga": 1025.11, "harga_kini": 816.6, "entry": 1233.26, "pelajaran": "ZEC BUY menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-27T08:58:07.248687+00:00", "simbol": "CRCLB", "arah": "SELL", "level": "STOP", "level_harga": 89.9436, "harga_kini": 48.29, "entry": 80.41, "pelajaran": "CRCLB SELL menyentuh STOP — vonis pasar datang, catat hasil"}
