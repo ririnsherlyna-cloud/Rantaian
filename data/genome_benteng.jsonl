@@ -14292,3 +14292,4 @@
 {"waktu": "2026-12-27T22:55:17.385788+00:00", "simbol": "WLD", "arah": "SELL", "level": "STOP", "level_harga": 0.538153, "harga_kini": 0.2499, "entry": 0.4449, "pelajaran": "WLD SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-27T22:55:17.385798+00:00", "simbol": "ORCA", "arah": "SELL", "level": "STOP", "level_harga": 1.96031, "harga_kini": 1.043, "entry": 1.679, "pelajaran": "ORCA SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-27T22:55:17.385807+00:00", "simbol": "SOXLB", "arah": "SELL", "level": "STOP", "level_harga": 114.687, "harga_kini": 39.19, "entry": 92.88, "pelajaran": "SOXLB SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-27T23:10:06.969521+00:00", "simbol": "XRP", "arah": "BUY", "level": "STOP", "level_harga": 0.7958533, "harga_kini": 0.7947, "entry": 0.803, "pelajaran": "XRP BUY menyentuh STOP — vonis pasar datang, catat hasil"}
