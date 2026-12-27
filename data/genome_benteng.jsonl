@@ -14000,3 +14000,4 @@
 {"waktu": "2026-12-27T12:59:12.378059+00:00", "simbol": "LTC", "arah": "SELL", "level": "STOP", "level_harga": 61.76, "harga_kini": 42.76, "entry": 56.81, "pelajaran": "LTC SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-27T13:04:03.692085+00:00", "simbol": "MAGIC", "arah": "SELL", "level": "TP", "level_harga": 0.07797491999999999, "harga_kini": 0.0781, "entry": 0.0822, "pelajaran": "MAGIC SELL menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-27T13:13:54.918827+00:00", "simbol": "ARB", "arah": "BUY", "level": "STOP", "level_harga": 0.104679, "harga_kini": 0.1046, "entry": 0.1068, "pelajaran": "ARB BUY menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-27T13:23:53.522724+00:00", "simbol": "ARB", "arah": "BUY", "level": "STOP", "level_harga": 0.104679, "harga_kini": 0.1046, "entry": 0.1068, "pelajaran": "ARB BUY menyentuh STOP — vonis pasar datang, catat hasil"}
