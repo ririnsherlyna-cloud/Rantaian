@@ -14567,3 +14567,4 @@
 {"waktu": "2026-12-28T09:48:56.472268+00:00", "simbol": "RENDER", "arah": "BUY", "level": "STOP", "level_harga": 1.002403, "harga_kini": 0.982, "entry": 1.028, "pelajaran": "RENDER BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-28T09:48:56.472275+00:00", "simbol": "ALGO", "arah": "BUY", "level": "STOP", "level_harga": 0.1055073, "harga_kini": 0.1052, "entry": 0.1093, "pelajaran": "ALGO BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-28T09:48:56.472282+00:00", "simbol": "MSTRB", "arah": "BUY", "level": "STOP", "level_harga": 65.25674, "harga_kini": 62.97, "entry": 67.04, "pelajaran": "MSTRB BUY menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-28T10:23:58.257395+00:00", "simbol": "ALGO", "arah": "BUY", "level": "STOP", "level_harga": 0.1055073, "harga_kini": 0.1054, "entry": 0.1093, "pelajaran": "ALGO BUY menyentuh STOP — vonis pasar datang, catat hasil"}
