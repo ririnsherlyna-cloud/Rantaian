@@ -20,3 +20,4 @@
 {"ts": "2026-12-26T04:37:48.934513+07:00", "event": "sandbox_tidur", "umur_stamp_menit": 329.3}
 {"ts": "2026-12-27T23:38:20.193668+07:00", "event": "sandbox_bangun", "durasi_menit": 2580.5}
 {"ts": "2026-12-28T04:01:51.859979+07:00", "event": "sandbox_tidur", "umur_stamp_menit": 170.6}
+{"ts": "2026-12-28T08:04:02.954073+07:00", "event": "sandbox_bangun", "durasi_menit": 242.2}
