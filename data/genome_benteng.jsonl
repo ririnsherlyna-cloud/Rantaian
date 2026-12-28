@@ -14697,3 +14697,5 @@
 {"waktu": "2026-12-28T22:52:42.544078+00:00", "simbol": "AVAX", "arah": "SELL", "level": "TP", "level_harga": 5.589671, "harga_kini": 5.595, "entry": 5.702, "pelajaran": "AVAX SELL menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-28T22:52:42.544115+00:00", "simbol": "RLUSD", "arah": "BUY", "level": "STOP", "level_harga": 1.0008, "harga_kini": 1.0008, "entry": 1.0017, "pelajaran": "RLUSD BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-28T23:02:41.820426+00:00", "simbol": "U", "arah": "BUY", "level": "TP", "level_harga": 1.0007001, "harga_kini": 1.00071, "entry": 1.0005, "pelajaran": "U BUY menyentuh TP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-28T23:12:34.480801+00:00", "simbol": "AVAX", "arah": "SELL", "level": "TP", "level_harga": 5.589671, "harga_kini": 5.59, "entry": 5.702, "pelajaran": "AVAX SELL menyentuh TP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-28T23:12:34.480845+00:00", "simbol": "RLUSD", "arah": "BUY", "level": "STOP", "level_harga": 1.0008, "harga_kini": 1.0008, "entry": 1.0017, "pelajaran": "RLUSD BUY menyentuh STOP — vonis pasar datang, catat hasil"}
