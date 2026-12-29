@@ -14891,3 +14891,4 @@
 {"waktu": "2026-12-29T16:33:33.689339+00:00", "simbol": "RLUSD", "arah": "BUY", "level": "STOP", "level_harga": 1.0008, "harga_kini": 1.0008, "entry": 1.0017, "pelajaran": "RLUSD BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-29T18:22:28.382593+00:00", "simbol": "LINK", "arah": "BUY", "level": "STOP", "level_harga": 7.359015, "harga_kini": 7.356, "entry": 7.726, "pelajaran": "LINK BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-29T18:37:03.461451+00:00", "simbol": "LINK", "arah": "BUY", "level": "STOP", "level_harga": 7.359015, "harga_kini": 7.358, "entry": 7.726, "pelajaran": "LINK BUY menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-29T19:41:21.065257+00:00", "simbol": "MSTRB", "arah": "BUY", "level": "STOP", "level_harga": 61.49556, "harga_kini": 61.42, "entry": 64.4, "pelajaran": "MSTRB BUY menyentuh STOP — vonis pasar datang, catat hasil"}
