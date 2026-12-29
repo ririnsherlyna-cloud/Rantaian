@@ -14786,3 +14786,4 @@
 {"waktu": "2026-12-29T05:27:48.182514+00:00", "simbol": "SOL", "arah": "SELL", "level": "STOP", "level_harga": 108.705, "harga_kini": 60.25, "entry": 100.95, "pelajaran": "SOL SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-29T05:27:48.182537+00:00", "simbol": "ETH", "arah": "SELL", "level": "STOP", "level_harga": 2499.21, "harga_kini": 1582.75, "entry": 2324.55, "pelajaran": "ETH SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-29T05:27:48.182548+00:00", "simbol": "LINK", "arah": "SELL", "level": "STOP", "level_harga": 12.5581, "harga_kini": 7.744, "entry": 11.406, "pelajaran": "LINK SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-29T05:37:30.458510+00:00", "simbol": "BANK", "arah": "SELL", "level": "TP", "level_harga": 0.024086879999999998, "harga_kini": 0.0241, "entry": 0.0258, "pelajaran": "BANK SELL menyentuh TP — vonis pasar datang, catat hasil"}
