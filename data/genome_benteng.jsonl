@@ -14801,3 +14801,4 @@
 {"waktu": "2026-12-29T06:17:28.812330+00:00", "simbol": "PUMP", "arah": "SELL", "level": "STOP", "level_harga": 0.00512079, "harga_kini": 0.003482, "entry": 0.004287, "pelajaran": "PUMP SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-29T06:17:28.812345+00:00", "simbol": "UNI", "arah": "SELL", "level": "STOP", "level_harga": 8.12697, "harga_kini": 4.707, "entry": 7.156, "pelajaran": "UNI SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-29T06:17:28.812355+00:00", "simbol": "TAO", "arah": "SELL", "level": "STOP", "level_harga": 280.946, "harga_kini": 177.9, "entry": 251.4, "pelajaran": "TAO SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-29T06:27:42.782150+00:00", "simbol": "BANK", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.0252659, "harga_kini": 0.0259, "entry": 0.0258, "pelajaran": "BANK SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
