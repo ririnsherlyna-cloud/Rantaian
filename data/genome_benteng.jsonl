@@ -14874,3 +14874,4 @@
 {"waktu": "2026-12-29T15:28:43.392339+00:00", "simbol": "DASH", "arah": "BUY", "level": "STOP", "level_harga": 47.2381, "harga_kini": 29.16, "entry": 53.47, "pelajaran": "DASH BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-29T15:28:43.392374+00:00", "simbol": "FIL", "arah": "SELL", "level": "STOP", "level_harga": 1.08525, "harga_kini": 0.4411, "entry": 0.9139, "pelajaran": "FIL SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-29T15:43:42.925712+00:00", "simbol": "RLUSD", "arah": "BUY", "level": "STOP", "level_harga": 1.0008, "harga_kini": 1.0008, "entry": 1.0017, "pelajaran": "RLUSD BUY menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-29T15:53:40.624884+00:00", "simbol": "RLUSD", "arah": "BUY", "level": "STOP", "level_harga": 1.0008, "harga_kini": 1.0008, "entry": 1.0017, "pelajaran": "RLUSD BUY menyentuh STOP — vonis pasar datang, catat hasil"}
