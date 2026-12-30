@@ -14900,3 +14900,4 @@
 {"waktu": "2026-12-29T23:00:35.551079+00:00", "simbol": "ZEC", "arah": "BUY", "level": "TP", "level_harga": 866.5343, "harga_kini": 870.1, "entry": 825.9, "pelajaran": "ZEC BUY menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-29T23:50:32.667588+00:00", "simbol": "BTC", "arah": "SELL", "level": "STOP", "level_harga": 83868.5, "harga_kini": 48094.3, "entry": 80150.56, "pelajaran": "BTC SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-29T23:55:36.065100+00:00", "simbol": "JST", "arah": "BUY", "level": "TP", "level_harga": 0.1830623, "harga_kini": 0.18319, "entry": 0.1773, "pelajaran": "JST BUY menyentuh TP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-30T00:05:29.961978+00:00", "simbol": "ZEC", "arah": "BUY", "level": "TP", "level_harga": 866.5343, "harga_kini": 868.5, "entry": 825.9, "pelajaran": "ZEC BUY menyentuh TP — vonis pasar datang, catat hasil"}
