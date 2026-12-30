@@ -15077,3 +15077,4 @@
 {"waktu": "2026-12-30T13:03:56.245623+00:00", "simbol": "BTC", "arah": "SELL", "level": "STOP", "level_harga": 83868.5, "harga_kini": 48612.67, "entry": 80150.56, "pelajaran": "BTC SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-30T13:03:56.245635+00:00", "simbol": "SOL", "arah": "SELL", "level": "STOP", "level_harga": 108.705, "harga_kini": 60.26, "entry": 100.95, "pelajaran": "SOL SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-30T13:03:56.245646+00:00", "simbol": "ETH", "arah": "SELL", "level": "STOP", "level_harga": 2499.21, "harga_kini": 1575.95, "entry": 2324.55, "pelajaran": "ETH SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-30T13:08:52.436572+00:00", "simbol": "MAGIC", "arah": "SELL", "level": "POWER MAX AMBISIUS", "level_harga": 0.07943805, "harga_kini": 0.0799, "entry": 0.0822, "pelajaran": "MAGIC SELL menyentuh POWER MAX AMBISIUS — vonis pasar datang, catat hasil"}
