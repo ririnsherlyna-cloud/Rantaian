@@ -14917,3 +14917,4 @@
 {"waktu": "2026-12-30T01:09:55.788580+00:00", "simbol": "STRK", "arah": "SELL", "level": "STOP", "level_harga": 0.0636113, "harga_kini": 0.06015, "entry": 0.04723, "pelajaran": "STRK SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-30T02:04:34.272498+00:00", "simbol": "XRP", "arah": "SELL", "level": "TP", "level_harga": 0.73164, "harga_kini": 0.7503, "entry": 0.7504, "pelajaran": "XRP SELL menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-30T02:04:34.272534+00:00", "simbol": "XRP", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.7224945, "harga_kini": 0.7503, "entry": 0.7504, "pelajaran": "XRP SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-30T02:19:35.059114+00:00", "simbol": "RLUSD", "arah": "BUY", "level": "STOP", "level_harga": 1.0008, "harga_kini": 1.0008, "entry": 1.0017, "pelajaran": "RLUSD BUY menyentuh STOP — vonis pasar datang, catat hasil"}
