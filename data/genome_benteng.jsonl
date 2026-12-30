@@ -15142,3 +15142,4 @@
 {"waktu": "2026-12-30T18:47:33.938874+00:00", "simbol": "NEAR", "arah": "SELL", "level": "STOP", "level_harga": 5.33607, "harga_kini": 2.436, "entry": 4.51, "pelajaran": "NEAR SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-30T18:47:33.938917+00:00", "simbol": "SUI", "arah": "SELL", "level": "STOP", "level_harga": 1.02541, "harga_kini": 0.5441, "entry": 0.9184, "pelajaran": "SUI SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-30T18:47:33.938936+00:00", "simbol": "SAGA", "arah": "SELL", "level": "STOP", "level_harga": 0.0206431, "harga_kini": 0.01042, "entry": 0.01801, "pelajaran": "SAGA SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-30T18:52:23.708211+00:00", "simbol": "RLUSD", "arah": "BUY", "level": "STOP", "level_harga": 1.0008, "harga_kini": 1.0008, "entry": 1.0017, "pelajaran": "RLUSD BUY menyentuh STOP — vonis pasar datang, catat hasil"}
