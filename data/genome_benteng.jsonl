@@ -15365,3 +15365,4 @@
 {"waktu": "2026-12-31T21:13:19.258770+00:00", "simbol": "C98", "arah": "BUY", "level": "JUAL AMBISIUS", "level_harga": 0.009135844, "harga_kini": 0.00997, "entry": 0.00781, "pelajaran": "C98 BUY menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-31T21:13:19.258782+00:00", "simbol": "ZRO", "arah": "SELL", "level": "STOP", "level_harga": 2.01443, "harga_kini": 0.572, "entry": 1.63, "pelajaran": "ZRO SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-31T21:28:12.953907+00:00", "simbol": "QNT", "arah": "BUY", "level": "STOP", "level_harga": 168.571, "harga_kini": 114.57, "entry": 204.01, "pelajaran": "QNT BUY menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-31T21:52:56.418415+00:00", "simbol": "ZEC", "arah": "BUY", "level": "STOP", "level_harga": 1025.11, "harga_kini": 1022.1, "entry": 1233.26, "pelajaran": "ZEC BUY menyentuh STOP — vonis pasar datang, catat hasil"}
