@@ -15308,3 +15308,4 @@
 {"waktu": "2026-12-31T15:52:37.676579+00:00", "simbol": "LINK", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 6.958705, "harga_kini": 7.522, "entry": 7.547, "pelajaran": "LINK SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-31T15:52:37.676590+00:00", "simbol": "NIL", "arah": "BUY", "level": "STOP", "level_harga": 0.0703149, "harga_kini": 0.03583, "entry": 0.09039, "pelajaran": "NIL BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-31T15:52:37.676616+00:00", "simbol": "SUI", "arah": "SELL", "level": "STOP", "level_harga": 1.02541, "harga_kini": 0.549, "entry": 0.9184, "pelajaran": "SUI SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-31T16:07:42.667462+00:00", "simbol": "ZEC", "arah": "BUY", "level": "STOP", "level_harga": 1025.11, "harga_kini": 1014.8, "entry": 1233.26, "pelajaran": "ZEC BUY menyentuh STOP — vonis pasar datang, catat hasil"}
