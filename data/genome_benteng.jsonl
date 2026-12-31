@@ -15318,3 +15318,4 @@
 {"waktu": "2026-12-31T17:07:10.883055+00:00", "simbol": "DOT", "arah": "SELL", "level": "STOP", "level_harga": 1.15446, "harga_kini": 0.521, "entry": 1.012, "pelajaran": "DOT SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-31T17:07:10.883101+00:00", "simbol": "FET", "arah": "SELL", "level": "STOP", "level_harga": 0.20101, "harga_kini": 0.0706, "entry": 0.175, "pelajaran": "FET SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2026-12-31T17:07:10.883111+00:00", "simbol": "NEAR", "arah": "SELL", "level": "STOP", "level_harga": 5.33607, "harga_kini": 2.498, "entry": 4.51, "pelajaran": "NEAR SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2026-12-31T17:31:55.209405+00:00", "simbol": "ZEC", "arah": "BUY", "level": "STOP", "level_harga": 1025.11, "harga_kini": 1022.0, "entry": 1233.26, "pelajaran": "ZEC BUY menyentuh STOP — vonis pasar datang, catat hasil"}
