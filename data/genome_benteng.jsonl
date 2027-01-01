@@ -15586,3 +15586,4 @@
 {"waktu": "2027-01-01T18:49:48.212593+00:00", "simbol": "DASH", "arah": "BUY", "level": "STOP", "level_harga": 47.2381, "harga_kini": 34.26, "entry": 53.47, "pelajaran": "DASH BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2027-01-01T18:49:48.212600+00:00", "simbol": "MAGIC", "arah": "SELL", "level": "POWER MAX AMBISIUS", "level_harga": 0.07943805, "harga_kini": 0.0795, "entry": 0.0822, "pelajaran": "MAGIC SELL menyentuh POWER MAX AMBISIUS — vonis pasar datang, catat hasil"}
 {"waktu": "2027-01-01T18:49:48.212607+00:00", "simbol": "NEAR", "arah": "SELL", "level": "STOP", "level_harga": 5.33607, "harga_kini": 2.689, "entry": 4.51, "pelajaran": "NEAR SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2027-01-01T19:04:24.258882+00:00", "simbol": "PEPE", "arah": "BUY", "level": "STOP", "level_harga": 3.66943e-06, "harga_kini": 3.66e-06, "entry": 4.32e-06, "pelajaran": "PEPE BUY menyentuh STOP — vonis pasar datang, catat hasil"}
