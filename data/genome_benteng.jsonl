@@ -15572,3 +15572,4 @@
 {"waktu": "2027-01-01T17:11:21.408213+00:00", "simbol": "UNI", "arah": "SELL", "level": "STOP", "level_harga": 8.12697, "harga_kini": 4.906, "entry": 7.156, "pelajaran": "UNI SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2027-01-01T17:11:21.408219+00:00", "simbol": "PENGU", "arah": "SELL", "level": "STOP", "level_harga": 0.00845744, "harga_kini": 0.003738, "entry": 0.007546, "pelajaran": "PENGU SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2027-01-01T17:11:21.408225+00:00", "simbol": "SOXLB", "arah": "SELL", "level": "STOP", "level_harga": 114.687, "harga_kini": 33.7, "entry": 92.88, "pelajaran": "SOXLB SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2027-01-01T17:35:54.414791+00:00", "simbol": "AAVE", "arah": "SELL", "level": "STOP", "level_harga": 152.307, "harga_kini": 97.74, "entry": 135.85, "pelajaran": "AAVE SELL menyentuh STOP — vonis pasar datang, catat hasil"}
