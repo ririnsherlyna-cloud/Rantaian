@@ -15467,3 +15467,4 @@
 {"waktu": "2027-01-01T07:31:44.999977+00:00", "simbol": "AVAX", "arah": "SELL", "level": "TP", "level_harga": 5.244198, "harga_kini": 5.543, "entry": 5.686, "pelajaran": "AVAX SELL menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2027-01-01T07:31:44.999985+00:00", "simbol": "AVAX", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 5.040461, "harga_kini": 5.543, "entry": 5.686, "pelajaran": "AVAX SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
 {"waktu": "2027-01-01T07:31:44.999993+00:00", "simbol": "DASH", "arah": "BUY", "level": "STOP", "level_harga": 47.2381, "harga_kini": 33.76, "entry": 53.47, "pelajaran": "DASH BUY menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2027-01-01T07:46:14.415064+00:00", "simbol": "CHIP", "arah": "BUY", "level": "JUAL AMBISIUS", "level_harga": 0.02306712, "harga_kini": 0.02313, "entry": 0.02156, "pelajaran": "CHIP BUY menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
