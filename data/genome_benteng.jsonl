@@ -15626,3 +15626,4 @@
 {"waktu": "2027-01-01T21:46:05.118412+00:00", "simbol": "QNT", "arah": "BUY", "level": "STOP", "level_harga": 168.571, "harga_kini": 125.25, "entry": 204.01, "pelajaran": "QNT BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2027-01-01T22:10:46.159115+00:00", "simbol": "ARB", "arah": "SELL", "level": "TP", "level_harga": 0.08714824, "harga_kini": 0.0917, "entry": 0.0916, "pelajaran": "ARB SELL menyentuh TP — vonis pasar datang, catat hasil"}
 {"waktu": "2027-01-01T22:10:46.159162+00:00", "simbol": "ARB", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.08503054, "harga_kini": 0.0917, "entry": 0.0916, "pelajaran": "ARB SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
+{"waktu": "2027-01-01T22:20:35.723678+00:00", "simbol": "MAGIC", "arah": "SELL", "level": "TP", "level_harga": 0.07797491999999999, "harga_kini": 0.0782, "entry": 0.0822, "pelajaran": "MAGIC SELL menyentuh TP — vonis pasar datang, catat hasil"}
