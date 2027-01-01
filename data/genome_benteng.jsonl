@@ -15471,3 +15471,4 @@
 {"waktu": "2027-01-01T08:06:01.602064+00:00", "simbol": "CHIP", "arah": "BUY", "level": "STOP", "level_harga": 0.0393054, "harga_kini": 0.02374, "entry": 0.05108, "pelajaran": "CHIP BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2027-01-01T08:30:40.852985+00:00", "simbol": "BTC", "arah": "SELL", "level": "STOP", "level_harga": 83868.5, "harga_kini": 49422.29, "entry": 80150.56, "pelajaran": "BTC SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2027-01-01T08:30:40.853041+00:00", "simbol": "SOL", "arah": "SELL", "level": "STOP", "level_harga": 108.705, "harga_kini": 60.23, "entry": 100.95, "pelajaran": "SOL SELL menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2027-01-01T08:35:32.163749+00:00", "simbol": "ZEC", "arah": "BUY", "level": "STOP", "level_harga": 1025.11, "harga_kini": 1025.1, "entry": 1233.26, "pelajaran": "ZEC BUY menyentuh STOP — vonis pasar datang, catat hasil"}
