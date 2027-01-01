@@ -15548,3 +15548,4 @@
 {"waktu": "2027-01-01T15:18:46.696260+00:00", "simbol": "ZEREBRO", "arah": "SELL", "level": "STOP", "level_harga": 0.0451429, "harga_kini": 0.021952, "entry": 0.02987, "pelajaran": "ZEREBRO SELL menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2027-01-01T15:23:33.782788+00:00", "simbol": "NIL", "arah": "BUY", "level": "STOP", "level_harga": 0.0703149, "harga_kini": 0.03481, "entry": 0.09039, "pelajaran": "NIL BUY menyentuh STOP — vonis pasar datang, catat hasil"}
 {"waktu": "2027-01-01T15:28:29.742881+00:00", "simbol": "ZEC", "arah": "BUY", "level": "STOP", "level_harga": 1025.11, "harga_kini": 1022.9, "entry": 1233.26, "pelajaran": "ZEC BUY menyentuh STOP — vonis pasar datang, catat hasil"}
+{"waktu": "2027-01-01T15:38:15.088346+00:00", "simbol": "MAGIC", "arah": "SELL", "level": "JUAL AMBISIUS", "level_harga": 0.0803587, "harga_kini": 0.0808, "entry": 0.0822, "pelajaran": "MAGIC SELL menyentuh JUAL AMBISIUS — vonis pasar datang, catat hasil"}
